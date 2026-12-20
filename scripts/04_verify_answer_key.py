@@ -41,9 +41,11 @@ def digits(amount: str) -> str:
 def main(split: str = "test") -> None:
     rows = [r for r in csv.DictReader(open(TRUTH / "fields.csv", encoding="utf-8"))
             if r["split"] == split and r["source_type"] == "text_pdf"]
-    kept = []
+    kept, previous = [], {}
     if OUT.exists():
-        kept = [r for r in csv.DictReader(open(OUT, encoding="utf-8")) if r["method"] != "text layer"]
+        old = list(csv.DictReader(open(OUT, encoding="utf-8")))
+        kept = [r for r in old if r["method"] != "text layer"]
+        previous = {(r["file"], r["field"]): r for r in old if r["method"] == "text layer"}
     today = date.today().isoformat()
     out, disagree = [], 0
     for r in rows:
@@ -75,9 +77,13 @@ def main(split: str = "test") -> None:
                     found = f"{pairs[0][0]} + {pairs[0][1]}" if pairs else ""
                 agrees = bool(found)
             disagree += not agrees
-            out.append({"file": r["file"], "source_type": r["source_type"], "field": field, "answer_key": key,
-                        "found_on_document": found, "agrees": "yes" if agrees else "NO", "method": "text layer",
-                        "verified_by": "scripts/04_verify_answer_key.py", "date": today})
+            row = {"file": r["file"], "source_type": r["source_type"], "field": field, "answer_key": key,
+                   "found_on_document": found, "agrees": "yes" if agrees else "NO", "method": "text layer",
+                   "verified_by": "scripts/04_verify_answer_key.py", "date": today}
+            old_row = previous.get((r["file"], field))
+            same = old_row and all(old_row[c] == row[c] for c in ("answer_key", "found_on_document", "agrees"))
+            row["date"] = old_row["date"] if same else today     # unchanged results keep their first date
+            out.append(row)
     with open(OUT, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=COLUMNS)
         w.writeheader()

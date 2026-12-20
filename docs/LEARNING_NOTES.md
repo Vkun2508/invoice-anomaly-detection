@@ -189,8 +189,9 @@ Full numbers: `reports/test/summary.md` and `reports/Evaluation_Report.pdf`.
   - white text on a black sidebar (scans)
   - a spaced-out monospaced font (scans)
 
-  The pipeline reported those fields as missing or unreadable instead of guessing, so they went to a
-  person: many false alarms, but no silent errors.
+  The pipeline reported almost all of those fields as missing or unreadable instead of guessing, so they
+  went to a person: many false alarms, but only 3 silent errors (two scan dates took the due date, and
+  one ₹ was read as a 7).
 - **After two general fixes made after the test run** (reported separately): 94% of fields right on test,
   text PDFs 100%.
 

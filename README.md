@@ -45,9 +45,10 @@ python -m pip install -r requirements.txt
 | Ubuntu / Debian | `sudo apt-get install tesseract-ocr` |
 
 Open a new terminal, then check: `tesseract --version`.
-On Windows, if "tesseract is not recognized", the pipeline still finds it in
-`C:\Program Files\Tesseract-OCR`. You can also set the environment variable `TESSERACT_CMD` to the
-full path of `tesseract.exe`.
+On Windows the installer often doesn't add Tesseract to PATH, so this may say "tesseract is not
+recognized". That's fine: the pipeline finds it in `C:\Program Files\Tesseract-OCR` by itself, and the
+setup check in step 3 confirms it. If you installed it elsewhere, set the environment variable
+`TESSERACT_CMD` to the full path of `tesseract.exe`.
 
 ### 3. Check the setup
 ```bash
@@ -70,7 +71,7 @@ python scripts/01_generate_invoices.py                # (optional) rebuild the s
 python run_pipeline.py --input data/invoices --out outputs
 python scripts/02_evaluate.py --split test            # scores the current code -> reports/test_after_fix/
 python scripts/02_evaluate.py --split test --outputs reports/test/frozen_outputs   # official results -> reports/test/
-python scripts/04_verify_answer_key.py                # checks the test answer key against the PDFs' text layer
+python scripts/04_verify_answer_key.py                # re-checks the test answer key against the PDFs' text layer
 python scripts/03_build_report.py                     # rebuilds reports/Evaluation_Report.pdf from reports/report.md
 python -m pytest                                      # automatic checks
 ```

@@ -19,8 +19,9 @@ seen during tuning.
 scorer's own matching rules; section 3 gives the standard groups.*
 
 **The short version:** on layouts it was tuned for, the pipeline is close to perfect, on text PDFs and scans
-alike. On two unfamiliar layouts it misses fields. Every miss is caught as "missing" or "unreadable" rather
-than read wrongly, so it causes false alarms in the review queue, not silent errors. Two general fixes
+alike. On two unfamiliar layouts it misses fields. Nearly every miss (68 of the 71 wrong values in the seven
+main fields) is reported as "missing" or "unreadable" rather than read wrongly, so it mostly causes false
+alarms in the review queue, not silent errors; the other 3 are described in section 5. Two general fixes
 made after the test run (section 7, reported separately) raise test accuracy from 83% to 94%. They are
 reported but are not the official result.
 
@@ -34,8 +35,8 @@ every true value and every planted problem.
   Indian, US and European number formats. The vendors also differ in their tax styles: GST, CGST + SGST,
   IGST, VAT, US sales tax and none.
 - **Formats:**
-  - **Text PDFs** (55%) carry a real text layer.
-  - **Scans** (45%) are pages rendered to images, then tilted, blurred, given noise and JPEG artefacts, and
+  - **Text PDFs** (53%) carry a real text layer.
+  - **Scans** (47%) are pages rendered to images, then tilted, blurred, given noise and JPEG artefacts, and
     saved as JPG/PNG or as image-only PDFs.
 - **Planted problems:**
   - duplicates: exact re-sends, re-scans of a PDF, a re-typed number ("SE/2026/0041" vs "SE-2026-41") and a
@@ -143,9 +144,16 @@ Every case is listed in `reports/test/failure_cases.md`.
 | Duplicate | missed ×1 | 1 | A layout D re-scan: its invoice number sits in the white-on-black sidebar and wasn't read, so the copy couldn't be matched to the original. |
 | Unreadable field | missed ×1 | 1 | A stain over a layout F scan's invoice number was reported as "missing" rather than "unreadable": the label itself wasn't recognised. The field still went to review, so the combined metric counts it as caught. |
 
-**Pattern.** Every error traces to the two unseen layouts, plus one ₹ misread. When the pipeline can't find
-a value, it says so instead of guessing. That's why precision for missing/unreadable fields is low (false
-alarms) while recall is 100% and no wrong value went unflagged.
+**Pattern.** Every error traces to the two unseen layouts. When the pipeline can't find a value, it usually
+says so instead of guessing: 68 of the 71 wrong values in the seven main fields were reported as missing or
+unreadable. That's why precision for missing/unreadable fields is low (false alarms) while recall is 100%.
+
+**Silent errors.** Three values were read wrongly with no warning, all on layout D scans. Two invoice dates
+took the due date printed below them in the sidebar, and one total had its ₹ read as a 7. All three
+invoices still reached the review queue (the misread total as the high-amount false alarm, the two dates
+because of other flags), but the wrong dates themselves weren't pointed out. Six optional fee amounts were
+also not found, five of them on layout F, where the totals band wasn't read. After the post-freeze fixes,
+the three silent errors and one missed fee remain.
 
 ## 6. Failure examples
 
@@ -162,7 +170,7 @@ removed whole rows, and the date was removed with them.
 ![Layout D sidebar](figures/fail_sidebar.png)
 
 **Example 3: white text on a black panel (layout D, scan).** Tesseract is trained on dark text on light
-paper: the invoice date was lost on 6 of the 7 layout D scans, and the invoice number on 3 of 7. The ₹ in "₹92,256.95" was also read as a
+paper: only 1 of the 7 layout D scans had its invoice date read correctly (4 were missed and 2 took the due date instead), and the invoice number was missed on 2 of the 6 that have one. The ₹ in "₹92,256.95" was also read as a
 7. Without a tax line to cross-check, the repair couldn't confirm the correction, which caused the one
 high-amount false alarm.
 

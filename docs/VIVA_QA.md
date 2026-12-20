@@ -204,8 +204,8 @@ missing or unreadable fields. Both decoys were correctly left alone.
 **36. Why so much worse on the unseen layouts?**
 Rule-based extraction relies on labels and positions it has seen. Layout F prints the totals as a band with
 the values further below the labels than the rules looked, and layout D prints the invoice details in a
-sidebar next to the table (in white on black on the scans). The pipeline didn't guess there: it reported
-the fields as missing or unreadable, so they went to a person. That's why the precision of those flags is
+sidebar next to the table (in white on black on the scans). The pipeline mostly didn't guess there: it
+reported the fields as missing or unreadable, so they went to a person. That's why the precision of those flags is
 low (false alarms), while their recall is 100%.
 
 **37. Did you change anything after seeing the test results?**
@@ -216,8 +216,10 @@ reproduced from the `rules-frozen` git tag.
 
 **38. Why is precision for missing/unreadable fields so low?**
 When the pipeline can't find a value on an unfamiliar layout, it raises "missing" or "unreadable" instead of
-guessing. On the test set that's 68 false alarms, all on the two unseen layouts, but no wrong value slipped
-through unflagged. For AP, a false alarm costs a minute of checking; a silently wrong total costs money.
+guessing. On the test set that's 68 false alarms, all on the two unseen layouts. Only 3 values were read
+wrongly without a warning: two scan dates that took the due date printed below them, and one total whose ₹
+was read as a 7 (that one was caught as a high-amount alarm). For AP, a false alarm costs a minute of
+checking; a silently wrong total costs money.
 
 **39. How do you know your answer key is right?**
 All 160 key values on the 32 test text PDFs were checked against the PDFs' own text layer by a script, and
