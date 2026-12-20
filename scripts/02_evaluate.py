@@ -1,7 +1,8 @@
 """Measure how well the pipeline did, against the answer keys in data/truth/.
 
     python run_pipeline.py --input data/invoices --out outputs      (run the pipeline on everything)
-    python scripts/02_evaluate.py --split test                       (score the held-out test invoices)
+    python scripts/02_evaluate.py --split test                       (score the current code -> reports/test_after_fix/)
+    python scripts/02_evaluate.py --split test --outputs reports/test/frozen_outputs   (official -> reports/test/)
 
 Two questions:
   1. Extraction: for each field, what share of invoices got the right value?
@@ -10,7 +11,7 @@ Two questions:
      recall (of the real problems, how many did we catch?). Every false alarm and every miss is
      listed in failure_cases.md so we can see WHY it happened.
 
-Writes reports/<split>/: extraction_accuracy.csv, line_items.csv, flag_metrics.csv, decoys.csv,
+Writes reports/<split>/ (frozen outputs) or reports/<split>_after_fix/ (anything else): extraction_accuracy.csv, line_items.csv, flag_metrics.csv, decoys.csv,
 failure_cases.md, summary.md and figures/accuracy_by_field.png.
 """
 
@@ -124,9 +125,17 @@ def main() -> None:
     parser.add_argument("--split", default="test", choices=["dev", "test", "all"])
     parser.add_argument("--outputs", default=str(ROOT / "outputs"), help="folder with the pipeline's CSVs")
     parser.add_argument("--truth", default=str(ROOT / "data" / "truth"))
+    parser.add_argument("--report-name", default="",
+                        help="folder under reports/ (default: <split> for the frozen outputs, else <split>_after_fix)")
     args = parser.parse_args()
 
-    out_dir = ROOT / "reports" / args.split
+    # reports/dev and reports/test hold the official results of the frozen run: only the frozen outputs may
+    # write there, so re-running the evaluation on newer code can never overwrite them.
+    frozen = Path(args.outputs).resolve() == (ROOT / "reports" / "test" / "frozen_outputs").resolve()
+    out_dir = ROOT / "reports" / (args.report_name or (args.split if frozen else f"{args.split}_after_fix"))
+    if out_dir.name in ("dev", "test") and not frozen:
+        sys.exit("reports/dev and reports/test hold the official frozen results. Score the frozen run with "
+                 "--outputs reports/test/frozen_outputs, or choose another --report-name.")
     (out_dir / "figures").mkdir(parents=True, exist_ok=True)
     truth_rows = read_csv(Path(args.truth) / "fields.csv")
     truth_items = read_csv(Path(args.truth) / "line_items.csv")
@@ -237,7 +246,9 @@ def main() -> None:
                         "precision": fmt(p), "recall": fmt(r), "f1": fmt(f1)})
         for unit in fp_list:
             file = unit[0] if isinstance(unit, tuple) else unit
-            reason = next((x["reason"] for x in pred_flag_rows if x["file"] == file and x["kind"] == kind), "")
+            field = unit[1] if isinstance(unit, tuple) else None     # the reason for THIS field
+            reason = next((x["reason"] for x in pred_flag_rows if x["file"] == file and x["kind"] == kind
+                           and (field is None or field in x["fields"].split("|"))), "")
             failures.append({"type": kind, "outcome": "false alarm", "file": file, "unit": str(unit),
                              "source_type": truths[file]["source_type"], "detail": reason})
         for unit in fn_list:

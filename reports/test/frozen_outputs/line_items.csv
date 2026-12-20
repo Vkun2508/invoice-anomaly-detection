@@ -1,0 +1,637 @@
+﻿source_file,line_no,description,quantity,unit_price,amount
+dev/inv_0001.pdf,1,Distribution Board 8-Way,2,3202.80,6405.60
+dev/inv_0001.pdf,2,Contactor 25A,2,1949.40,3898.80
+dev/inv_0001.pdf,3,MCB 32A Double Pole,22,427.50,9405.00
+dev/inv_0001.pdf,4,Copper Wire 2.5mm 90m coil,4,2747.40,10989.60
+dev/inv_0002.pdf,1,Aluminium Profile 40x40 per m,21.5,13.22,284.23
+dev/inv_0002.pdf,2,Sealing Ring Set,63,8.10,510.30
+dev/inv_0002.pdf,3,Linear Guide Rail 600mm,6,125.36,752.16
+dev/inv_0002.pdf,4,Timing Belt HTD 5M,48,16.75,804.00
+dev/inv_0006.pdf,1,A4 Copier Paper 75gsm ream,7,229.81,1608.67
+dev/inv_0006.pdf,2,Printer Toner Cartridge,1,3196.00,3196.00
+dev/inv_0006.pdf,3,Sticky Notes 3x3,42,86.53,3634.26
+dev/inv_0006.pdf,4,Ballpoint Pens Box of 50,9,300.70,2706.30
+dev/inv_0006.pdf,5,File Folders pack of 25,9,270.88,2437.92
+dev/inv_0006.pdf,6,Wall Clock,4,691.20,2764.80
+dev/inv_0010.pdf,1,SSO Add-on,49,13.82,677.18
+dev/inv_0010.pdf,2,Data Export Job,22,37.00,814.00
+dev/inv_0010.pdf,3,Storage 100GB Block,46,20.50,943.00
+dev/inv_0010.pdf,4,Training Session hr,10,147.00,1470.00
+dev/inv_0010.pdf,5,"API Calls per 1,000",98,13.40,1313.20
+dev/inv_0010.pdf,6,Audit Log Retention,179,8.69,1555.51
+dev/inv_0010.pdf,7,Sandbox Environment,10,69.38,693.80
+dev/inv_0011.pdf,1,Audit Log Retention,332,9.41,3124.12
+dev/inv_0011.pdf,2,Premium Connector,18,60.18,1083.24
+dev/inv_0011.pdf,3,Storage 100GB Block,94,23.72,2229.68
+dev/inv_0015.pdf,1,Evening Snack Box,20,93.39,1867.80
+dev/inv_0015.pdf,2,Sweet Box 500g,5,333.76,1668.80
+dev/inv_0015.pdf,3,Tea & Snacks per head,18,57.18,1029.24
+dev/inv_0015.pdf,4,Biryani Tray serves 10,1,1532.65,1532.65
+dev/inv_0021.png,1,Tea & Snacks per head,282,61.26,17275.32
+dev/inv_0021.png,2,Service Staff per day,7,838.80,5871.60
+dev/inv_0021.png,3,Sweet Box 500g,20,296.64,5932.80
+dev/inv_0021.png,4,Packaged Water 1L,649,19.24,12486.76
+dev/inv_0023.pdf,1,HDPE Bag 12x16,1993,6.61,13173.73
+dev/inv_0023.pdf,2,Edge Protector 1m,891,14.21,12661.11
+dev/inv_0023.pdf,3,Pallet Wrap 20 micron,20,438.29,8765.80
+dev/inv_0023.pdf,4,Stretch Film 500mm,15,328.64,4929.60
+dev/inv_0023.pdf,5,Bubble Wrap Roll 100m,16,758.16,12130.56
+dev/inv_0023.pdf,6,Corrugated Box 5-ply 18x12x10,261,36.52,9049.66
+dev/inv_0023.pdf,7,BOPP Tape 48mm,263,53.51,14073.13
+dev/inv_0023.pdf,8,Carton Sealing Strap,89,94.43,8404.27
+dev/inv_0029.pdf,1,Cable Tray 2m,6,801.84,4811.04
+dev/inv_0029.pdf,2,Distribution Board 8-Way,1,3515.60,3515.60
+dev/inv_0029.pdf,3,Copper Wire 2.5mm 90m coil,1,3060.90,3060.90
+dev/inv_0029.pdf,4,MCB 32A Double Pole,12,484.65,5815.80
+dev/inv_0029.pdf,5,Modular Switch Plate,34,172.80,5875.20
+dev/inv_0029.pdf,6,Ceiling Fan 1200mm,1,2607.60,2607.60
+dev/inv_0029.pdf,7,Contactor 25A,2,2052.00,4104.00
+dev/inv_0030.jpg,1,Stretch Film 500mm,58,318.40,18467.20
+dev/inv_0030.jpg,2,Edge Protector 1m,1068,14.56,15550.08
+dev/inv_0030.jpg,3,Pallet Wrap 20 micron,43,387.45,16660.35
+dev/inv_0030.jpg,4,Corrugated Box 5-ply 18x12x10,175,36.94,6464.50
+dev/inv_0030.jpg,5,BOPP Tape 48mm,191,53.77,10270.07
+dev/inv_0030.jpg,6,HDPE Bag 12x16,2172,6.02,13075.44
+dev/inv_0030.jpg,7,Bubble Wrap Roll 100m,23,718.38,16522.74
+dev/inv_0032.pdf,1,Aluminium Profile 40x40 per m,18.5,14.58,269.73
+dev/inv_0032.pdf,2,Timing Belt HTD 5M,27,19.06,514.62
+dev/inv_0032.pdf,3,Ball Bearing 6205-2RS,108,6.60,712.80
+dev/inv_0032.pdf,4,Hydraulic Hose DN16 per m,16,20.07,321.12
+dev/inv_0032.pdf,5,Gear Motor 0.75kW,2,273.13,546.26
+dev/inv_0032.pdf,6,Coupling Jaw 28/38,10,29.52,295.20
+dev/inv_0032.pdf,7,Sealing Ring Set,26,8.63,224.38
+dev/inv_0032.pdf,8,Linear Guide Rail 600mm,3,123.63,370.89
+dev/inv_0035.jpg,1,Packaged Water 1L,52,20.10,1045.20
+dev/inv_0035.jpg,2,Sweet Box 500g,7,341.76,2392.32
+dev/inv_0035.jpg,3,Evening Snack Box,25,96.62,2415.50
+dev/inv_0035.jpg,4,Service Staff per day,2,911.70,1823.40
+dev/inv_0035.jpg,5,Biryani Tray serves 10,1,1452.90,1452.90
+dev/inv_0036.pdf,1,Servo Stabilizer 5kVA,1,15573.00,15573.00
+dev/inv_0036.pdf,2,MCB 32A Double Pole,11,450.90,4959.90
+dev/inv_0036.pdf,3,Earthing Kit,2,2116.40,4232.80
+dev/inv_0036.pdf,4,Industrial Socket 63A,3,1276.25,3828.75
+dev/inv_0036.pdf,5,Copper Wire 2.5mm 90m coil,3,2966.85,8900.55
+dev/inv_0036.pdf,6,LED Panel Light 18W,9,602.02,5418.18
+dev/inv_0036.pdf,7,Modular Switch Plate,39,184.50,7195.50
+dev/inv_0036.pdf,8,Cable Tray 2m,7,719.16,5034.12
+dev/inv_0036.pdf,9,Distribution Board 8-Way,2,3661.80,7323.60
+dev/inv_0041.pdf,1,Data Export Job - Delta,9,33.95,305.55
+dev/inv_0041.pdf,2,Platform Seat Pro month - Atlas,6,49.15,294.90
+dev/inv_0041.pdf,3,"API Calls per 1,000 - Kite",22,12.90,283.80
+dev/inv_0041.pdf,4,Premium Connector - Nimbus,2,64.56,129.12
+dev/inv_0041.pdf,5,Premium Connector - Vega,7,57.84,404.88
+dev/inv_0041.pdf,6,Audit Log Retention - Delta,22,8.60,189.20
+dev/inv_0041.pdf,7,Sandbox Environment - Vega,3,78.30,234.90
+dev/inv_0041.pdf,8,Sandbox Environment - Lumen,5,74.10,370.50
+dev/inv_0041.pdf,9,Sandbox Environment - Helix,2,73.65,147.30
+dev/inv_0041.pdf,10,Audit Log Retention - Helix,37,8.51,314.87
+dev/inv_0041.pdf,11,Premium Connector - Kite,7,56.28,393.96
+dev/inv_0041.pdf,12,Sandbox Environment - Delta,3,74.70,224.10
+dev/inv_0041.pdf,13,"API Calls per 1,000 - Nimbus",17,12.40,210.80
+dev/inv_0041.pdf,14,Storage 100GB Block - Orion,17,20.55,349.35
+dev/inv_0041.pdf,15,Data Export Job - Helix,12,36.12,433.44
+dev/inv_0041.pdf,16,Support Hours - Lumen,2,126.84,253.68
+dev/inv_0041.pdf,17,"API Calls per 1,000 - Vega",10,13.49,134.90
+dev/inv_0041.pdf,18,SSO Add-on - Lumen,7,14.87,104.09
+dev/inv_0041.pdf,19,Audit Log Retention - Ember,40,9.15,366.00
+dev/inv_0041.pdf,20,Training Session hr - Nimbus,2,147.45,294.90
+dev/inv_0041.pdf,21,Storage 100GB Block - Nimbus,17,22.51,382.67
+dev/inv_0041.pdf,22,Support Hours - Zephyr,2,111.60,223.20
+dev/inv_0041.pdf,23,Audit Log Retention - Lumen,12,9.11,109.32
+dev/inv_0041.pdf,24,Audit Log Retention - Nimbus,19,8.59,163.21
+dev/inv_0041.pdf,25,"API Calls per 1,000 - Quark",24,11.65,279.60
+dev/inv_0041.pdf,26,Data Export Job - Sigma,4,36.16,144.64
+dev/inv_0041.pdf,27,SSO Add-on - Zephyr,27,14.81,399.87
+dev/inv_0041.pdf,28,Audit Log Retention - Orion,46,8.51,391.46
+dev/inv_0041.pdf,29,Training Session hr - Helix,1,143.25,143.25
+dev/inv_0041.pdf,30,Premium Connector - Orion,2,64.44,128.88
+dev/inv_0041.pdf,31,Audit Log Retention - Zephyr,49,8.53,417.97
+dev/inv_0041.pdf,32,SSO Add-on - Delta,17,14.46,245.82
+dev/inv_0041.pdf,33,Platform Seat Pro month - Ember,7,45.82,320.74
+dev/inv_0041.pdf,34,Audit Log Retention - Kite,53,8.32,440.96
+dev/inv_0041.pdf,35,Sandbox Environment - Pulse,4,78.23,312.92
+dev/inv_0042.pdf,1,Coupling Jaw 28/38,15,30.52,457.80
+dev/inv_0042.pdf,2,Ball Bearing 6205-2RS,150,6.55,982.50
+dev/inv_0042.pdf,3,Timing Belt HTD 5M,73,17.76,1296.48
+dev/inv_0042.pdf,4,Sealing Ring Set,168,8.33,1399.44
+dev/inv_0044.pdf,1,Timing Belt HTD 5M,19,17.40,330.60
+dev/inv_0044.pdf,2,Steel Shaft D30 per m,9.5,38.12,362.14
+dev/inv_0044.pdf,3,Sealing Ring Set,43,8.74,375.82
+dev/inv_0044.pdf,4,Coupling Jaw 28/38,10,29.64,296.40
+dev/inv_0044.pdf,5,Aluminium Profile 40x40 per m,14.5,14.00,203.00
+dev/inv_0044.pdf,6,Linear Guide Rail 600mm,2,114.82,229.64
+dev/inv_0044.pdf,7,Gear Motor 0.75kW,1,306.31,306.31
+dev/inv_0044.pdf,8,Ball Bearing 6205-2RS,46,6.41,294.86
+dev/inv_0046.pdf,1,Timing Belt HTD 5M,12,16.72,200.64
+dev/inv_0046.pdf,2,Hydraulic Hose DN16 per m,16,21.96,351.36
+dev/inv_0046.pdf,3,Linear Guide Rail 600mm,3,124.99,374.97
+dev/inv_0046.pdf,4,Steel Shaft D30 per m,5,36.19,180.95
+dev/inv_0046.pdf,5,Coupling Jaw 28/38,19,32.60,619.40
+dev/inv_0046.pdf,6,Ball Bearing 6205-2RS,52,7.02,365.04
+dev/inv_0046.pdf,7,Gear Motor 0.75kW,2,293.15,586.30
+dev/inv_0046.pdf,8,Sealing Ring Set,31,8.87,274.97
+dev/inv_0048.pdf,1,Safety Gloves pair,44,4.41,194.04
+dev/inv_0048.pdf,2,Anchor Bolts box of 50,13,25.44,330.72
+dev/inv_0048.pdf,3,Torque Wrench 1/2in,2,63.18,126.36
+dev/inv_0048.pdf,4,Tape Measure 25ft,37,11.69,432.53
+dev/inv_0048.pdf,5,Claw Hammer 16oz,20,14.75,295.00
+dev/inv_0048.pdf,6,Wood Screws #8 box,57,7.10,404.70
+dev/inv_0049.pdf,1,Edge Protector 1m,751,13.38,10048.38
+dev/inv_0049.pdf,2,Bubble Wrap Roll 100m,37,758.16,28051.92
+dev/inv_0049.pdf,3,Carton Sealing Strap,107,95.10,10175.70
+dev/inv_0049.pdf,4,Stretch Film 500mm,67,311.36,20861.12
+dev/inv_0049.pdf,5,Laminated Pouch 250g,3176,5.06,16070.56
+dev/inv_0049.pdf,6,Pallet Wrap 20 micron,65,424.76,27609.40
+dev/inv_0051.pdf,1,LED Panel Light 18W,36,624.34,22476.24
+dev/inv_0051.pdf,2,MCB 32A Double Pole,29,433.35,12567.15
+dev/inv_0051.pdf,3,Contactor 25A,5,1977.90,9889.50
+dev/inv_0051.pdf,4,Earthing Kit,4,2149.40,8597.60
+dev/inv_0053.pdf,1,Gear Motor 0.75kW,3,283.71,851.13
+dev/inv_0053.pdf,2,Aluminium Profile 40x40 per m,32.5,13.52,439.40
+dev/inv_0053.pdf,3,Linear Guide Rail 600mm,3,114.70,344.10
+dev/inv_0053.pdf,4,Ball Bearing 6205-2RS,66,6.30,415.80
+dev/inv_0053.pdf,5,Timing Belt HTD 5M,26,18.96,492.96
+dev/inv_0053.pdf,6,Steel Shaft D30 per m,9.5,39.19,372.31
+dev/inv_0053.pdf,7,Sealing Ring Set,69,8.84,609.96
+dev/inv_0055.pdf,1,Stretch Film 500mm,15,309.76,4646.40
+dev/inv_0055.pdf,2,Corrugated Box 5-ply 18x12x10,149,38.19,5690.31
+dev/inv_0055.pdf,3,BOPP Tape 48mm,251,52.83,13260.33
+dev/inv_0055.pdf,4,Edge Protector 1m,1022,13.44,13735.68
+dev/inv_0055.pdf,5,HDPE Bag 12x16,2396,6.09,14591.64
+dev/inv_0055.pdf,6,Carton Sealing Strap,169,92.34,15605.46
+dev/inv_0055.pdf,7,Laminated Pouch 250g,1118,4.45,4975.10
+dev/inv_0056.pdf,1,A4 Copier Paper 75gsm ream,7,229.81,1608.67
+dev/inv_0056.pdf,2,Printer Toner Cartridge,1,3196.00,3196.00
+dev/inv_0056.pdf,3,Sticky Notes 3x3,42,86.53,3634.26
+dev/inv_0056.pdf,4,Ballpoint Pens Box of 50,13,300.70,3909.10
+dev/inv_0056.pdf,5,File Folders pack of 25,9,270.88,2437.92
+dev/inv_0056.pdf,6,Wall Clock,4,691.20,2764.80
+dev/inv_0058.pdf,1,Printer Toner Cartridge,1,3559.80,3559.80
+dev/inv_0058.pdf,2,File Folders pack of 25,18,271.70,4890.60
+dev/inv_0058.pdf,3,Ballpoint Pens Box of 50,5,332.32,1661.60
+dev/inv_0058.pdf,4,Sticky Notes 3x3,67,79.48,5325.16
+dev/inv_0059.jpg,1,Training Session hr,43,144.45,6211.35
+dev/inv_0059.jpg,2,SSO Add-on,522,15.53,8106.66
+dev/inv_0059.jpg,3,Storage 100GB Block,163,23.54,3837.02
+dev/inv_0059.jpg,4,Sandbox Environment,67,70.43,4718.81
+dev/inv_0059.jpg,5,"API Calls per 1,000",463,13.40,6204.20
+dev/inv_0059.jpg,6,Platform Seat Pro month,98,47.09,4614.82
+dev/inv_0060.png,1,Steel Shaft D30 per m,22,37.08,815.76
+dev/inv_0060.png,2,Ball Bearing 6205-2RS,38,7.27,276.26
+dev/inv_0060.png,3,Linear Guide Rail 600mm,4,131.44,525.76
+dev/inv_0060.png,4,Coupling Jaw 28/38,21,31.50,661.50
+dev/inv_0060.png,5,Gear Motor 0.75kW,1,268.84,268.84
+dev/inv_0060.png,6,Sealing Ring Set,54,8.05,434.70
+dev/inv_0061.pdf,1,Support Hours,4,121.44,485.76
+dev/inv_0061.pdf,2,Data Export Job,34,34.23,1163.82
+dev/inv_0061.pdf,3,Sandbox Environment,13,74.48,968.24
+dev/inv_0061.pdf,4,Premium Connector,6,60.66,363.96
+dev/inv_0061.pdf,5,SSO Add-on,59,13.92,821.28
+dev/inv_0061.pdf,6,Storage 100GB Block,29,21.74,630.46
+dev/inv_0061.pdf,7,Training Session hr,2,154.65,309.30
+dev/inv_0061.pdf,8,Platform Seat Pro month,13,46.89,609.57
+dev/inv_0061.pdf,9,"API Calls per 1,000",23,12.51,287.73
+dev/inv_0063.pdf,1,Sandbox Environment,46,74.85,3443.10
+dev/inv_0063.pdf,2,SSO Add-on,222,14.36,3187.92
+dev/inv_0063.pdf,3,Storage 100GB Block,62,22.51,1395.62
+dev/inv_0064.pdf,1,PVC Pipe 2in x 10ft,20,12.32,246.40
+dev/inv_0064.pdf,2,Cordless Drill 18V,4,134.93,539.72
+dev/inv_0064.pdf,3,Safety Gloves pair,103,4.53,466.59
+dev/inv_0064.pdf,4,Torque Wrench 1/2in,8,61.81,494.48
+dev/inv_0064.pdf,5,Claw Hammer 16oz,20,14.05,281.00
+dev/inv_0064.pdf,6,Hex Bolts M10 box of 100,23,18.31,421.13
+dev/inv_0066.pdf,1,Sticky Notes 3x3,23,84.49,1943.27
+dev/inv_0066.pdf,2,Desk Organiser,13,602.88,7837.44
+dev/inv_0066.pdf,3,File Folders pack of 25,16,263.73,4219.68
+dev/inv_0066.pdf,4,Whiteboard Markers set,11,190.57,2096.27
+dev/inv_0070.pdf,1,SSO Add-on,54,14.70,793.80
+dev/inv_0070.pdf,2,"API Calls per 1,000",97,11.59,1124.23
+dev/inv_0070.pdf,3,Training Session hr,5,156.30,781.50
+dev/inv_0070.pdf,4,Storage 100GB Block,28,20.35,569.80
+dev/inv_0070.pdf,5,Premium Connector,16,62.04,992.64
+dev/inv_0070.pdf,6,Support Hours,9,114.24,1028.16
+dev/inv_0070.pdf,7,Sandbox Environment,28,74.55,2087.40
+dev/inv_0071.pdf,1,Aluminium Profile 40x40 per m,38.5,13.16,506.66
+dev/inv_0071.pdf,2,Gear Motor 0.75kW,2,306.88,613.76
+dev/inv_0071.pdf,3,Steel Shaft D30 per m,20,39.12,782.40
+dev/inv_0071.pdf,4,Hydraulic Hose DN16 per m,38.5,21.66,833.91
+dev/inv_0071.pdf,5,Ball Bearing 6205-2RS,105,7.01,736.05
+dev/inv_0071.pdf,6,Linear Guide Rail 600mm,5,125.86,629.30
+dev/inv_0071.pdf,7,Sealing Ring Set,62,8.27,512.74
+dev/inv_0077.jpg,1,Wall Clock,3,663.12,1989.36
+dev/inv_0077.jpg,2,Ballpoint Pens Box of 50,5,329.22,1646.10
+dev/inv_0077.jpg,3,A4 Copier Paper 75gsm ream,8,255.29,2042.32
+dev/inv_0077.jpg,4,Desk Organiser,4,656.00,2624.00
+dev/inv_0077.jpg,5,Sticky Notes 3x3,11,84.49,929.39
+dev/inv_0077.jpg,6,File Folders pack of 25,5,271.15,1355.75
+dev/inv_0077.jpg,7,Printer Toner Cartridge,1,3478.20,3478.20
+dev/inv_0078.pdf,1,File Folders pack of 25,12,278.03,3336.36
+dev/inv_0078.pdf,2,Printer Toner Cartridge,1,3410.20,3410.20
+dev/inv_0078.pdf,3,Wall Clock,2,690.48,1380.96
+dev/inv_0078.pdf,4,Stapler Heavy Duty,8,546.52,4372.16
+dev/inv_0078.pdf,5,Ballpoint Pens Box of 50,17,328.29,5580.93
+dev/inv_0080.jpg,1,Pallet Wrap 20 micron,30,429.68,12890.40
+dev/inv_0080.jpg,2,Carton Sealing Strap,238,99.56,23695.28
+dev/inv_0080.jpg,3,HDPE Bag 12x16,3996,6.58,26293.68
+dev/inv_0080.jpg,4,Laminated Pouch 250g,2381,4.98,11857.38
+dev/inv_0080.jpg,5,Edge Protector 1m,785,14.81,11625.85
+dev/inv_0083.pdf,1,Pallet Wrap 20 micron,39,386.63,15078.57
+dev/inv_0083.pdf,2,Edge Protector 1m,959,14.28,13694.52
+dev/inv_0083.pdf,3,Bubble Wrap Roll 100m,8,746.46,5971.68
+dev/inv_0083.pdf,4,HDPE Bag 12x16,1162,6.99,8122.38
+dev/inv_0083.pdf,5,Carton Sealing Strap,169,95.95,16215.55
+dev/inv_0083.pdf,6,BOPP Tape 48mm,182,48.88,8896.16
+dev/inv_0083.pdf,7,Corrugated Box 5-ply 18x12x10,444,36.75,16317.00
+dev/inv_0083.pdf,8,Laminated Pouch 250g,2257,4.72,10653.04
+dev/inv_0086.pdf,1,Support Hours,4,121.44,485.76
+dev/inv_0086.pdf,2,Data Export Job,34,34.23,1163.82
+dev/inv_0086.pdf,3,Sandbox Environment,13,74.48,968.24
+dev/inv_0086.pdf,4,Premium Connector,6,60.66,363.96
+dev/inv_0086.pdf,5,SSO Add-on,59,13.92,821.28
+dev/inv_0086.pdf,6,Storage 100GB Block,29,21.74,630.46
+dev/inv_0086.pdf,7,Training Session hr,2,154.65,309.30
+dev/inv_0086.pdf,8,Platform Seat Pro month,13,46.89,609.57
+dev/inv_0086.pdf,9,"API Calls per 1,000",23,12.51,287.73
+dev/inv_0088.pdf,1,File Folders pack of 25,12,278.03,3336.36
+dev/inv_0088.pdf,2,Printer Toner Cartridge,1,3410.20,3410.20
+dev/inv_0088.pdf,3,Wall Clock,2,690.48,1380.96
+dev/inv_0088.pdf,4,Stapler Heavy Duty,8,546.52,4372.16
+dev/inv_0088.pdf,5,Ballpoint Pens Box of 50,17,328.29,5580.93
+dev/inv_0089.jpg,1,SSO Add-on,91,14.40,1310.40
+dev/inv_0089.jpg,2,Platform Seat Pro month,59,46.01,2714.59
+dev/inv_0089.jpg,3,Training Session hr,14,150.30,2104.20
+dev/inv_0090.pdf,1,Aluminium Profile 40x40 per m,18.5,14.58,269.73
+dev/inv_0090.pdf,2,Timing Belt HTD 5M,27,19.06,514.62
+dev/inv_0090.pdf,3,Ball Bearing 6205-2RS,108,6.60,712.80
+dev/inv_0090.pdf,4,Hydraulic Hose DN16 per m,16,20.07,321.12
+dev/inv_0090.pdf,5,Gear Motor 0.75kW,2,273.13,546.26
+dev/inv_0090.pdf,6,Coupling Jaw 28/38,10,29.52,295.20
+dev/inv_0090.pdf,7,Sealing Ring Set,26,8.63,224.38
+dev/inv_0090.pdf,8,Linear Guide Rail 600mm,3,123.63,370.89
+dev/inv_0091.pdf,1,Printer Toner Cartridge,1,3559.80,3559.80
+dev/inv_0091.pdf,2,File Folders pack of 25,18,271.70,4890.60
+dev/inv_0091.pdf,3,Ballpoint Pens Box of 50,5,332.32,1661.60
+dev/inv_0091.pdf,4,Sticky Notes 3x3,67,79.48,5325.16
+dev/inv_0094.pdf,1,Sticky Notes 3x3,34,85.68,2913.12
+dev/inv_0094.pdf,2,A4 Copier Paper 75gsm ream,7,245.74,1720.18
+dev/inv_0094.pdf,3,Desk Organiser,1,643.84,643.84
+dev/inv_0094.pdf,4,Ballpoint Pens Box of 50,9,309.69,2787.21
+dev/inv_0094.pdf,5,File Folders pack of 25,4,255.48,1021.92
+dev/inv_0094.pdf,6,Wall Clock,5,702.72,3513.60
+dev/inv_0094.pdf,7,Printer Toner Cartridge,1,3420.40,3420.40
+dev/inv_0094.pdf,8,Whiteboard Markers set,16,188.86,3021.76
+dev/inv_0094.pdf,9,Stapler Heavy Duty,5,498.68,2493.40
+dev/inv_0095.pdf,1,Sandbox Environment - Ember,3,76.05,228.15
+dev/inv_0095.pdf,2,Platform Seat Pro month - Orion,3,45.91,137.73
+dev/inv_0095.pdf,3,Data Export Job - Pulse,4,33.25,133.00
+dev/inv_0095.pdf,4,Support Hours - Delta,2,118.08,236.16
+dev/inv_0095.pdf,5,Audit Log Retention - Nimbus,23,8.34,191.82
+dev/inv_0095.pdf,6,Sandbox Environment - Sigma,2,70.50,141.00
+dev/inv_0095.pdf,7,Storage 100GB Block - Lumen,8,21.67,173.36
+dev/inv_0095.pdf,8,Audit Log Retention - Quark,21,9.27,194.67
+dev/inv_0095.pdf,9,Audit Log Retention - Pulse,17,9.14,155.38
+dev/inv_0095.pdf,10,Support Hours - Helix,1,114.36,114.36
+dev/inv_0095.pdf,11,Training Session hr - Vega,1,141.00,141.00
+dev/inv_0095.pdf,12,Support Hours - Pulse,1,125.28,125.28
+dev/inv_0095.pdf,13,Premium Connector - Atlas,3,63.48,190.44
+dev/inv_0095.pdf,14,"API Calls per 1,000 - Kite",20,11.64,232.80
+dev/inv_0095.pdf,15,Premium Connector - Kite,2,58.68,117.36
+dev/inv_0095.pdf,16,Support Hours - Lumen,2,123.96,247.92
+dev/inv_0095.pdf,17,"API Calls per 1,000 - Helix",8,11.60,92.80
+dev/inv_0095.pdf,18,Training Session hr - Kite,2,159.00,318.00
+dev/inv_0095.pdf,19,Support Hours - Orion,1,119.76,119.76
+dev/inv_0095.pdf,20,Sandbox Environment - Lumen,2,77.70,155.40
+dev/inv_0095.pdf,21,Support Hours - Ember,2,119.52,239.04
+dev/inv_0095.pdf,22,Support Hours - Vega,2,112.80,225.60
+dev/inv_0095.pdf,23,"API Calls per 1,000 - Ember",8,11.95,95.60
+dev/inv_0095.pdf,24,Sandbox Environment - Quark,3,73.43,220.29
+dev/inv_0095.pdf,25,Support Hours - Atlas,1,116.88,116.88
+dev/inv_0095.pdf,26,Audit Log Retention - Sigma,25,9.14,228.50
+dev/inv_0095.pdf,27,Support Hours - Sigma,1,123.00,123.00
+dev/inv_0095.pdf,28,Training Session hr - Orion,1,138.45,138.45
+dev/inv_0095.pdf,29,Storage 100GB Block - Helix,10,21.38,213.80
+dev/inv_0095.pdf,30,Data Export Job - Orion,6,32.80,196.80
+dev/inv_0095.pdf,31,"API Calls per 1,000 - Atlas",8,11.59,92.72
+dev/inv_0095.pdf,32,Premium Connector - Pulse,4,56.58,226.32
+dev/inv_0097.pdf,1,Bubble Wrap Roll 100m,67,777.66,52103.22
+dev/inv_0097.pdf,2,Laminated Pouch 250g,7292,4.74,34564.08
+dev/inv_0097.pdf,3,Pallet Wrap 20 micron,83,398.52,33077.16
+dev/inv_0099.pdf,1,Edge Protector 1m,830,13.27,11014.10
+dev/inv_0099.pdf,2,Laminated Pouch 250g,2065,4.86,8212.23
+dev/inv_0099.pdf,3,Corrugated Box 5-ply 18x12x10,745,36.10,26894.50
+dev/inv_0099.pdf,4,BOPP Tape 48mm,438,55.74,24414.12
+dev/inv_0099.pdf,5,Pallet Wrap 20 micron,27,441.57,11922.39
+dev/inv_0102.pdf,1,Sandbox Environment,14,75.23,1053.22
+dev/inv_0102.pdf,2,"API Calls per 1,000",68,12.15,826.20
+dev/inv_0102.pdf,3,SSO Add-on,129,15.44,1991.76
+dev/inv_0105.pdf,1,Sandbox Environment,46,74.85,3443.10
+dev/inv_0105.pdf,2,SSO Add-on,222,14.36,3187.92
+dev/inv_0105.pdf,3,Storage 100GB Block,62,22.51,1395.62
+dev/inv_0108.pdf,1,Laminated Pouch 250g,972,5.04,4898.88
+dev/inv_0108.pdf,2,Bubble Wrap Roll 100m,18,759.72,13674.96
+dev/inv_0108.pdf,3,Edge Protector 1m,672,12.96,8709.12
+dev/inv_0108.pdf,4,Stretch Film 500mm,33,305.60,10084.80
+dev/inv_0108.pdf,5,Pallet Wrap 20 micron,39,384.99,15014.61
+dev/inv_0108.pdf,6,Corrugated Box 5-ply 18x12x10,281,40.13,11276.53
+dev/inv_0108.pdf,7,BOPP Tape 48mm,340,50.08,17027.20
+dev/inv_0108.pdf,8,Carton Sealing Strap,140,87.69,12276.60
+dev/inv_0110.pdf,1,HDPE Bag 12x16,3925,6.88,27004.00
+dev/inv_0110.pdf,2,Laminated Pouch 250g,6975,4.92,34317.00
+dev/inv_0110.pdf,3,BOPP Tape 48mm,378,53.20,20109.60
+dev/inv_0110.pdf,4,Stretch Film 500mm,92,320.32,29469.44
+dev/inv_0110.pdf,5,Pallet Wrap 20 micron,90,412.05,37084.50
+dev/inv_0112.pdf,1,BOPP Tape 48mm,206,53.72,11066.32
+dev/inv_0112.pdf,2,Bubble Wrap Roll 100m,42,727.74,30565.08
+dev/inv_0112.pdf,3,HDPE Bag 12x16,4698,6.42,30161.16
+dev/inv_0112.pdf,4,Corrugated Box 5-ply 18x12x10,322,38.11,12271.42
+dev/inv_0112.pdf,5,Pallet Wrap 20 micron,57,415.74,23697.18
+dev/inv_0115.pdf,1,Coupling Jaw 28/38,10,29.42,294.20
+dev/inv_0115.pdf,2,Sealing Ring Set,15,8.92,133.80
+dev/inv_0115.pdf,3,Hydraulic Hose DN16 per m,7,21.19,148.33
+dev/inv_0115.pdf,4,Aluminium Profile 40x40 per m,19.5,14.91,290.75
+dev/inv_0115.pdf,5,Gear Motor 0.75kW,1,275.42,275.42
+dev/inv_0115.pdf,6,Steel Shaft D30 per m,8,37.19,297.52
+dev/inv_0115.pdf,7,Linear Guide Rail 600mm,3,125.12,375.36
+dev/inv_0115.pdf,8,Timing Belt HTD 5M,17,18.80,319.60
+dev/inv_0117.jpg,1,Printer Toner Cartridge,1,3219.80,3219.80
+dev/inv_0117.jpg,2,File Folders pack of 25,10,264.83,2648.30
+dev/inv_0117.jpg,3,Whiteboard Markers set,15,186.20,2793.00
+dev/inv_0117.jpg,4,A4 Copier Paper 75gsm ream,7,235.45,1648.15
+dev/inv_0117.jpg,5,Desk Organiser,5,684.80,3424.00
+dev/inv_0117.jpg,6,Ballpoint Pens Box of 50,5,287.06,1435.30
+dev/inv_0117.jpg,7,Sticky Notes 3x3,10,87.81,878.10
+dev/inv_0117.jpg,8,Stapler Heavy Duty,5,530.92,2654.60
+dev/inv_0118.pdf,1,Printer Toner Cartridge,9,3423.80,30814.20
+dev/inv_0118.pdf,2,Whiteboard Markers set,144,202.92,29220.48
+dev/inv_0118.pdf,3,File Folders pack of 25,85,283.53,24100.05
+dev/inv_0118.pdf,4,Stapler Heavy Duty,45,485.16,21832.20
+dev/inv_0119.pdf,1,Coupling Jaw 28/38,29,32.13,931.77
+dev/inv_0119.pdf,2,Sealing Ring Set,81,7.79,630.99
+dev/inv_0119.pdf,3,Hydraulic Hose DN16 per m,39,21.21,827.19
+dev/inv_0119.pdf,4,Linear Guide Rail 600mm,11,133.18,1464.98
+dev/inv_0120.pdf,1,Sealing Ring Set,45,7.91,355.95
+dev/inv_0120.pdf,2,Timing Belt HTD 5M,66,17.42,1149.72
+dev/inv_0120.pdf,3,Gear Motor 0.75kW,4,264.84,1059.36
+dev/inv_0120.pdf,4,Steel Shaft D30 per m,12,35.73,428.76
+dev/inv_0120.pdf,5,Coupling Jaw 28/38,32,31.85,1019.20
+dev/inv_0122.pdf,1,Paint Roller Kit,339,9.79,3318.81
+dev/inv_0122.pdf,2,Anchor Bolts box of 50,167,24.94,4164.98
+dev/inv_0122.pdf,3,Safety Gloves pair,1146,3.88,4446.48
+dev/inv_0122.pdf,4,Cordless Drill 18V,20,119.58,2391.60
+dev/inv_0123.pdf,1,Data Export Job,36,37.52,1350.72
+dev/inv_0123.pdf,2,Training Session hr,5,139.20,696.00
+dev/inv_0123.pdf,3,Platform Seat Pro month,13,47.48,617.24
+dev/inv_0123.pdf,4,Storage 100GB Block,19,22.46,426.74
+dev/inv_0123.pdf,5,SSO Add-on,25,13.82,345.50
+dev/inv_0123.pdf,6,Audit Log Retention,45,8.29,373.05
+dev/inv_0123.pdf,7,"API Calls per 1,000",77,11.84,911.68
+dev/inv_0125.pdf,1,Copper Wire 2.5mm 90m coil,1,2952.60,2952.60
+dev/inv_0125.pdf,2,Modular Switch Plate,23,171.00,3933.00
+dev/inv_0125.pdf,3,Servo Stabilizer 5kVA,1,14804.50,14804.50
+dev/inv_0125.pdf,4,Distribution Board 8-Way,1,3403.40,3403.40
+dev/inv_0125.pdf,5,MCB 32A Double Pole,9,433.80,3904.20
+dev/inv_0125.pdf,6,Ceiling Fan 1200mm,3,2793.10,8379.30
+dev/inv_0125.pdf,7,Earthing Kit,2,2127.40,4254.80
+dev/inv_0125.pdf,8,LED Panel Light 18W,12,601.40,7216.80
+dev/inv_0125.pdf,9,Cable Tray 2m,10,750.36,7503.60
+dev/inv_0127.pdf,1,Contactor 25A,1,1905.70,1905.70
+dev/inv_0127.pdf,2,Copper Wire 2.5mm 90m coil,2,2710.35,5420.70
+dev/inv_0127.pdf,3,Servo Stabilizer 5kVA,1,13369.00,13369.00
+dev/inv_0127.pdf,4,Distribution Board 8-Way,2,3185.80,6371.60
+dev/inv_0127.pdf,5,Earthing Kit,4,2336.40,9345.60
+dev/inv_0127.pdf,6,Ceiling Fan 1200mm,2,2459.20,4918.40
+dev/inv_0127.pdf,7,LED Panel Light 18W,8,605.12,4840.96
+dev/inv_0127.pdf,8,Cable Tray 2m,10,762.06,7620.60
+dev/inv_0128.pdf,1,Edge Protector 1m,751,13.38,10048.38
+dev/inv_0128.pdf,2,Bubble Wrap Roll 100m,37,758.16,28051.92
+dev/inv_0128.pdf,3,Carton Sealing Strap,107,95.10,10175.70
+dev/inv_0128.pdf,4,Stretch Film 500mm,67,311.36,20861.12
+dev/inv_0128.pdf,5,Laminated Pouch 250g,3176,5.06,16070.56
+dev/inv_0128.pdf,6,Pallet Wrap 20 micron,65,424.76,27609.40
+dev/inv_0129.jpg,1,Desk Organiser,4,650.88,2603.52
+dev/inv_0129.jpg,2,Sticky Notes 3x3,20,89.93,1798.60
+dev/inv_0129.jpg,3,Whiteboard Markers set,16,183.73,2939.68
+dev/inv_0129.jpg,4,File Folders pack of 25,6,295.90,1775.40
+dev/inv_0129.jpg,5,A4 Copier Paper 75gsm ream,7,256.52,1795.64
+dev/inv_0129.jpg,6,Stapler Heavy Duty,3,488.28,1464.84
+dev/inv_0129.jpg,7,Ballpoint Pens Box of 50,7,301.63,2111.41
+dev/inv_0129.jpg,8,Printer Toner Cartridge,1,3270.80,3270.80
+dev/inv_0129.jpg,9,Wall Clock,3,696.96,2090.88
+test/inv_0003.pdf,1,Wall Clock,4,747.36,2989.44
+test/inv_0003.pdf,2,Desk Organiser,4,673.28,2693.12
+test/inv_0003.pdf,3,Ballpoint Pens Box of 50,7,300.08,2100.56
+test/inv_0003.pdf,4,Whiteboard Markers set,23,200.64,4614.72
+test/inv_0003.pdf,5,Printer Toner Cartridge,1,3491.80,3491.80
+test/inv_0003.pdf,6,Stapler Heavy Duty,4,488.80,1955.20
+test/inv_0003.pdf,7,File Folders pack of 25,8,296.45,2371.60
+test/inv_0004.pdf,1,Data Export Job,27,37.03,999.81
+test/inv_0004.pdf,2,Platform Seat Pro month,7,51.25,358.75
+test/inv_0004.pdf,3,SSO Add-on,41,15.26,625.66
+test/inv_0004.pdf,4,Support Hours,6,113.76,682.56
+test/inv_0004.pdf,5,Training Session hr,2,155.10,310.20
+test/inv_0004.pdf,6,Sandbox Environment,5,71.03,355.15
+test/inv_0004.pdf,7,Premium Connector,12,60.90,730.80
+test/inv_0004.pdf,8,"API Calls per 1,000",74,12.51,925.74
+test/inv_0004.pdf,9,Audit Log Retention,69,9.34,644.46
+test/inv_0007.pdf,1,A4 Copier Paper 75gsm ream,8,237.41,1899.28
+test/inv_0007.pdf,2,Desk Organiser,2,668.16,1336.32
+test/inv_0007.pdf,3,Ballpoint Pens Box of 50,3,306.90,920.70
+test/inv_0007.pdf,4,File Folders pack of 25,10,257.40,2574.00
+test/inv_0007.pdf,5,Wall Clock,1,688.32,688.32
+test/inv_0007.pdf,6,Stapler Heavy Duty,2,555.88,1111.76
+test/inv_0007.pdf,7,Printer Toner Cartridge,1,3168.80,3168.80
+test/inv_0013.pdf,1,HDPE Bag 12x16,2821,6.74,19013.54
+test/inv_0013.pdf,2,Bubble Wrap Roll 100m,23,734.76,16899.48
+test/inv_0013.pdf,3,BOPP Tape 48mm,320,53.98,17273.60
+test/inv_0013.pdf,4,Pallet Wrap 20 micron,34,442.80,15055.20
+test/inv_0013.pdf,5,Laminated Pouch 250g,3803,4.38,16657.14
+test/inv_0013.pdf,6,Carton Sealing Strap,157,90.73,14244.61
+test/inv_0013.pdf,7,Edge Protector 1m,395,14.78,5838.10
+test/inv_0013.pdf,8,Corrugated Box 5-ply 18x12x10,266,38.49,10238.34
+test/inv_0014.pdf,1,Safety Gloves pair,45,4.43,199.35
+test/inv_0014.pdf,2,Paint Roller Kit,19,9.98,189.62
+test/inv_0014.pdf,3,Wood Screws #8 box,77,7.06,543.62
+test/inv_0014.pdf,4,Tape Measure 25ft,40,13.25,530.00
+test/inv_0014.pdf,5,Hex Bolts M10 box of 100,11,19.36,212.96
+test/inv_0017.jpg,1,AS Flyers 150gsm x500,3,49.20,147.60
+test/inv_0017.jpg,2,Business Cards x250,10,23.83,238.30
+test/inv_0017.jpg,3,Brochures A4& 8pp x100,2,89.11,178.22
+test/inv_0017.jpg,4,Letterheads x500,3,53.82,161.46
+test/inv_0017.jpg,5,Roll-up Banner 85x200,5,58.09,290.45
+test/inv_0017.jpg,6,Vinyl Stickers 50mm x200,7,32.46,227.22
+test/inv_0018.pdf,1,Platform Seat Pro month,17,45.47,772.99
+test/inv_0018.pdf,2,"API Calls per 1,000",64,11.84,757.76
+test/inv_0018.pdf,3,Premium Connector,25,58.02,1450.50
+test/inv_0018.pdf,4,Sandbox Environment,18,79.28,1427.04
+test/inv_0018.pdf,5,SSO Add-on,53,13.89,736.17
+test/inv_0018.pdf,6,Support Hours,9,122.40,1101.60
+test/inv_0018.pdf,7,Audit Log Retention,111,9.44,1047.84
+test/inv_0018.pdf,8,Data Export Job,32,33.11,1059.52
+test/inv_0018.pdf,9,Storage 100GB Block,53,22.53,1194.09
+test/inv_0019.pdf,1,Foil Embossing Setup,4,85.68,342.72
+test/inv_0019.pdf,2,Business Cards x250,11,23.16,254.76
+test/inv_0019.pdf,3,A5 Flyers 150gsm x500,7,46.85,327.95
+test/inv_0019.pdf,4,Brochures A4 8pp x100,3,96.90,290.70
+test/inv_0019.pdf,5,Posters A2 x10,6,55.67,334.02
+test/inv_0019.pdf,6,Vinyl Stickers 50mm x200,10,29.79,297.90
+test/inv_0024.pdf,1,Pallet Wrap 20 micron,34,379.25,12894.50
+test/inv_0024.pdf,2,Edge Protector 1m,945,13.43,12691.35
+test/inv_0024.pdf,3,BOPP Tape 48mm,162,51.43,8331.66
+test/inv_0024.pdf,4,Corrugated Box 5-ply 18x12x10,293,40.17,11769.81
+test/inv_0024.pdf,5,HDPE Bag 12x16,1533,6.11,9366.63
+test/inv_0024.pdf,6,Carton Sealing Strap,136,90.63,12325.68
+test/inv_0024.pdf,7,Bubble Wrap Roll 100m,16,825.24,13203.84
+test/inv_0026.jpg,1,Edge Protector 1m,1004,13.68,13734.72
+test/inv_0026.jpg,2,BOPP Tape 48mm,149,55.95,8336.55
+test/inv_0026.jpg,3,Corrugated Box 5-ply 18x12x10,605,36.10,21840.50
+test/inv_0026.jpg,4,Laminated Pouch 250g,5386,4.94,26606.84
+test/inv_0026.jpg,5,Bubble Wrap Roll 100m,16,719.16,11506.56
+test/inv_0026.jpg,6,Stretch Film 500mm,45,325.44,14644.80
+test/inv_0026.jpg,7,HDPE Bag 12x16,3177,6.48,20586.96
+test/inv_0027.pdf,1,Corrugated Box 5-ply 18x12x10,2989,39.18,117109.02
+test/inv_0027.pdf,2,Bubble Wrap Roll 100m,132,759.72,100283.04
+test/inv_0027.pdf,3,Pallet Wrap 20 micron,461,377.20,173889.20
+test/inv_0027.pdf,4,Laminated Pouch 250g,20629,4.55,93861.95
+test/inv_0027.pdf,5,Stretch Film 500mm,144,333.44,48015.36
+test/inv_0027.pdf,6,BOPP Tape 48mm,1108,52.57,58247.56
+test/inv_0027.pdf,7,HDPE Bag 12x16,26263,6.96,182790.48
+test/inv_0033.jpg,1,Letterheads x500,5,56.32,281.60
+test/inv_0033.jpg,2,Roll-up Banner 85x200,3,61.88,185.64
+test/inv_0033.jpg,3,Business Cards x250,8,25.13,201.04
+test/inv_0033.jpg,4,Posters A2 x10,6,58.21,349.26
+test/inv_0033.jpg,5,AS Flyers 150gsm x500,6,44.50,267.00
+test/inv_0034.pdf,1,Printer Toner Cartridge,1,3213.00,3213.00
+test/inv_0034.pdf,2,Stapler Heavy Duty,1,557.96,557.96
+test/inv_0034.pdf,3,A4 Copier Paper 75gsm ream,12,234.96,2819.52
+test/inv_0034.pdf,4,Desk Organiser,3,662.40,1987.20
+test/inv_0034.pdf,5,File Folders pack of 25,7,273.63,1915.41
+test/inv_0034.pdf,6,Wall Clock,3,690.48,2071.44
+test/inv_0034.pdf,7,Whiteboard Markers set,14,182.02,2548.28
+test/inv_0034.pdf,8,Ballpoint Pens Box of 50,4,327.98,1311.92
+test/inv_0037.pdf,1,Business Cards x250,9,24.89,224.01
+test/inv_0037.pdf,2,Roll-up Banner 85x200,4,66.71,266.84
+test/inv_0037.pdf,3,Posters A2 x10,9,50.00,450.00
+test/inv_0037.pdf,4,Foil Embossing Setup,5,82.79,413.95
+test/inv_0037.pdf,5,A5 Flyers 150gsm x500,3,45.46,136.38
+test/inv_0039.pdf,1,Hex Bolts M10 box of 100,14,18.84,263.76
+test/inv_0039.pdf,2,Work Light LED,5,35.42,177.10
+test/inv_0039.pdf,3,Safety Gloves pair,106,3.87,410.22
+test/inv_0039.pdf,4,Wood Screws #8 box,38,7.79,296.02
+test/inv_0039.pdf,5,Torque Wrench 1/2in,5,65.53,327.65
+test/inv_0045.pdf,1,Foil Embossing Setup,7,86.11,602.77
+test/inv_0045.pdf,2,A5 Flyers 150gsm x500,15,48.58,728.70
+test/inv_0045.pdf,3,Brochures A4 8pp x100,8,95.95,767.60
+test/inv_0050.pdf,1,Gear Motor 0.75kW,1,274.56,274.56
+test/inv_0050.pdf,2,Sealing Ring Set,81,7.74,626.94
+test/inv_0050.pdf,3,Ball Bearing 6205-2RS,72,6.42,462.24
+test/inv_0050.pdf,4,Hydraulic Hose DN16 per m,34,20.27,689.18
+test/inv_0052.pdf,1,Ballpoint Pens Box of 50,10,308.45,3084.50
+test/inv_0052.pdf,2,Wall Clock,2,761.76,1523.52
+test/inv_0052.pdf,3,Sticky Notes 3x3,21,89.34,1876.14
+test/inv_0052.pdf,4,Stapler Heavy Duty,6,486.72,2920.32
+test/inv_0052.pdf,5,File Folders pack of 25,5,277.20,1386.00
+test/inv_0052.pdf,6,A4 Copier Paper 75gsm ream,8,233.49,1867.92
+test/inv_0052.pdf,7,Desk Organiser,3,689.92,2069.76
+test/inv_0054.pdf,1,Business Cards x250,12,22.68,272.16
+test/inv_0054.pdf,2,Letterheads x500,12,55.85,670.20
+test/inv_0054.pdf,3,Foil Embossing Setup,2,81.86,163.72
+test/inv_0054.pdf,4,A5 Flyers 150gsm x500,10,49.01,490.10
+test/inv_0062.jpg,1,Coupling Jaw 28/38,20,31.00,620.00
+test/inv_0062.jpg,2,Hydraulic Hose DN16 per m,8.5,22.62,192.27
+test/inv_0062.jpg,3,Ball Bearing 6205-2RS,34,6.29,213.86
+test/inv_0062.jpg,4,Gear Motor 0.75kW,2,267.41,534.82
+test/inv_0062.jpg,5,Sealing Ring Set,36,7.95,286.20
+test/inv_0062.jpg,6,Linear Guide Rail 600mm,5,117.68,588.40
+test/inv_0062.jpg,7,Aluminium Profile 40x40 per m,41,14.48,593.68
+test/inv_0062.jpg,8,Timing Belt HTD 5M,13,18.45,239.85
+test/inv_0065.pdf,1,Roll-up Banner 85x200,53,59.64,3160.92
+test/inv_0065.pdf,2,Brochures A4 8pp x100,30,90.92,2727.60
+test/inv_0065.pdf,3,A5 Flyers 150gsm x500,88,49.25,4334.00
+test/inv_0067.pdf,1,Claw Hammer 16oz,35,14.96,523.60
+test/inv_0067.pdf,2,PVC Pipe 2in x 10ft,27,11.15,301.05
+test/inv_0067.pdf,3,Tape Measure 25ft,40,12.60,504.00
+test/inv_0067.pdf,4,Safety Gloves pair,86,4.30,369.80
+test/inv_0067.pdf,5,Anchor Bolts box of 50,11,24.17,265.87
+test/inv_0067.pdf,6,Torque Wrench 1/2in,7,58.22,407.54
+test/inv_0067.pdf,7,Hex Bolts M10 box of 100,20,17.83,356.60
+test/inv_0067.pdf,8,Wood Screws #8 box,52,7.15,371.80
+test/inv_0069.png,1,Printer Toner Cartridge,1,3593.80,3593.80
+test/inv_0069.png,2,Whiteboard Markers set,9,199.12,1792.08
+test/inv_0069.png,3,Desk Organiser,3,645.76,1937.28
+test/inv_0069.png,4,File Folders pack of 25,5,269.50,1347.50
+test/inv_0069.png,5,Ballpoint Pens Box of 50,6,327.98,1967.88
+test/inv_0069.png,6,Stapler Heavy Duty,4,550.16,2200.64
+test/inv_0069.png,7,Wall Clock,4,666.00,2664.00
+test/inv_0069.png,8,Sticky Notes 3x3,41,81.43,3338.63
+test/inv_0072.pdf,1,Foil Embossing Setup,3,88.91,266.73
+test/inv_0072.pdf,2,Roll-up Banner 85x200,13,64.17,834.21
+test/inv_0072.pdf,3,Business Cards x250,28,24.55,687.40
+test/inv_0075.pdf,1,Hydraulic Hose DN16 per m,22.5,22.36,503.10
+test/inv_0075.pdf,2,Aluminium Profile 40x40 per m,35.5,14.81,525.76
+test/inv_0075.pdf,3,Ball Bearing 6205-2RS,63,6.82,429.66
+test/inv_0075.pdf,4,Sealing Ring Set,47,8.83,415.01
+test/inv_0075.pdf,5,Linear Guide Rail 600mm,3,125.74,377.22
+test/inv_0079.pdf,1,Brochures A4 8pp x100,2,91.96,183.92
+test/inv_0079.pdf,2,Posters A2 x10,5,53.78,268.90
+test/inv_0079.pdf,3,Roll-up Banner 85x200,3,61.57,184.71
+test/inv_0079.pdf,4,Foil Embossing Setup,4,82.79,331.16
+test/inv_0079.pdf,5,Letterheads x500,5,55.51,277.55
+test/inv_0079.pdf,6,A5 Flyers 150gsm x500,7,46.70,326.90
+test/inv_0081.pdf,1,Brochures A4 8pp x100,4,88.92,355.68
+test/inv_0081.pdf,2,Posters A2 x10,8,49.73,397.84
+test/inv_0081.pdf,3,Vinyl Stickers 50mm x200,18,28.64,515.52
+test/inv_0081.pdf,4,Roll-up Banner 85x200,2,65.16,130.32
+test/inv_0081.pdf,5,Business Cards x250,17,23.93,406.81
+test/inv_0082.pdf,1,Posters A2 x10,6,50.17,354.43
+test/inv_0082.pdf,2,Foil Embossing Setup,6,81.43,488.58
+test/inv_0082.pdf,3,Business Cards x250,18,24.50,441.00
+test/inv_0092.pdf,1,Whiteboard Markers set,7,198.36,1388.52
+test/inv_0092.pdf,2,File Folders pack of 25,8,278.85,2230.80
+test/inv_0092.pdf,3,Printer Toner Cartridge,1,3216.40,3216.40
+test/inv_0092.pdf,4,Wall Clock,3,756.00,2268.00
+test/inv_0092.pdf,5,Desk Organiser,3,620.16,1860.48
+test/inv_0092.pdf,6,Ballpoint Pens Box of 50,10,298.22,2982.20
+test/inv_0092.pdf,7,Stapler Heavy Duty,3,487.76,1463.28
+test/inv_0092.pdf,8,Sticky Notes 3x3,31,86.45,2679.95
+test/inv_0093.pdf,1,Earthing Kit,6,2032.80,12196.80
+test/inv_0093.pdf,2,Ceiling Fan 1200mm,3,2732.15,8196.45
+test/inv_0093.pdf,3,Industrial Socket 63A,9,1207.50,10867.50
+test/inv_0093.pdf,4,Cable Tray 2m,9,836.94,7532.46
+test/inv_0100.pdf,1,"API Calls per 1,000",211,11.81,2491.91
+test/inv_0100.pdf,2,Platform Seat Pro month,25,46.65,1166.25
+test/inv_0100.pdf,3,Data Export Job,77,33.43,2574.11
+test/inv_0106.pdf,1,Steel Shaft D30 per m,14.5,38.81,562.75
+test/inv_0106.pdf,2,Coupling Jaw 28/38,7,33.71,235.97
+test/inv_0106.pdf,3,Gear Motor 0.75kW,1,278.28,278.28
+test/inv_0106.pdf,4,Timing Belt HTD 5M,26,18.60,483.60
+test/inv_0106.pdf,5,Aluminium Profile 40x40 per m,25.5,13.69,349.10
+test/inv_0106.pdf,6,Ball Bearing 6205-2RS,73,6.62,483.26
+test/inv_0106.pdf,7,Linear Guide Rail 600mm,1,119.66,119.66
+test/inv_0106.pdf,8,Sealing Ring Set,42,8.37,351.54
+test/inv_0107.pdf,1,Business Cards x250,35,23.54,823.90
+test/inv_0107.pdf,2,Foil Embossing Setup,8,83.05,664.40
+test/inv_0107.pdf,3,Letterheads x500,15,59.80,897.00
+test/inv_0113.pdf,1,Cable Tray 2m,4,792.48,3169.92
+test/inv_0113.pdf,2,MCB 32A Double Pole,22,484.20,10652.40
+test/inv_0113.pdf,3,Servo Stabilizer 5kVA,1,14036.00,14036.00
+test/inv_0113.pdf,4,Modular Switch Plate,19,177.84,3378.96
+test/inv_0113.pdf,5,LED Panel Light 18W,5,582.80,2914.00
+test/inv_0113.pdf,6,Ceiling Fan 1200mm,3,2612.90,7838.70
+test/inv_0124.pdf,1,Platform Seat Pro month,37,45.91,1698.67
+test/inv_0124.pdf,2,Training Session hr,6,145.05,870.30
+test/inv_0124.pdf,3,Audit Log Retention,243,8.98,2182.14
+test/inv_0124.pdf,4,"API Calls per 1,000",197,11.55,2275.35
+test/inv_0124.pdf,5,Support Hours,15,118.08,1771.20
+test/inv_0130.pdf,1,Vinyl Stickers 50mm x200,16,28.83,461.28
+test/inv_0130.pdf,2,Letterheads x500,4,58.23,232.92
+test/inv_0130.pdf,3,A5 Flyers 150gsm x500,9,46.80,421.20
+test/inv_0133.pdf,1,Vinyl Stickers 50mm x200,13,33.45,434.85
+test/inv_0133.pdf,2,Foil Embossing Setup,8,78.80,630.40
+test/inv_0133.pdf,3,Business Cards x250,36,23.88,859.68
+test/inv_0134.pdf,1,Ballpoint Pens Box of 50,10,308.45,3084.50
+test/inv_0134.pdf,2,Wall Clock,2,761.76,1523.52
+test/inv_0134.pdf,3,Sticky Notes 3x3,21,89.34,1876.14
+test/inv_0134.pdf,4,Stapler Heavy Duty,6,486.72,2920.32
+test/inv_0134.pdf,5,File Folders pack of 25,5,277.20,1386.00
+test/inv_0134.pdf,6,A4 Copier Paper 75gsm ream,8,233.49,1867.92
+test/inv_0134.pdf,7,Desk Organiser,3,689.92,2069.76

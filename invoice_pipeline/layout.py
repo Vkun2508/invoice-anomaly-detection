@@ -180,10 +180,10 @@ def value_candidates(hit: LabelHit, rows: list[Row], labels: dict[str, list[str]
     right_phrases = [p for p in hit.row.phrases[hit.phrase_index + 1:] if _has_alnum(p.text)]
     if right_phrases and not match_label(right_phrases[0].text, labels):
         out.append((right_phrases[0].text, right_phrases[0].conf))
-    # Below: the nearest phrase under the label (same column), within about two lines.
+    # Below: the nearest phrase under the label (same column), within about three lines.
     # Another row may sit in between (e.g. a large vendor name beside a small label grid).
     label_phrase = hit.phrase
-    max_drop = max(3 * hit.row.height, 24.0)
+    max_drop = max(3 * hit.row.height, 36.0)          # a totals band can print values ~30 pt below
     for row in rows:
         if row.page != hit.row.page or not 0 < row.cy - hit.row.cy <= max_drop:
             continue

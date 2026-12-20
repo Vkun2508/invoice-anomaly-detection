@@ -175,10 +175,19 @@ def _fill_fields(rec: InvoiceRecord, rows_by_page: list[list[Row]], regions, ocr
     With `pages` (scans), a label whose value can't be found gets its box re-read on its own."""
     all_rows = [row for rows in rows_by_page for row in rows]
 
-    def in_table(row: Row) -> bool:
-        return any(r.page == row.page and r.top - 1 <= row.cy <= r.bottom + 1 for r in regions)
+    # Leave the line-items table out of the label search, so a "Total" or "GST" column heading isn't
+    # taken for the invoice total or tax. Only the words INSIDE the table's width are left out: some
+    # layouts print the invoice details in a sidebar next to the table, on the same rows.
+    def outside_table(row: Row) -> Row | None:
+        tables = [r for r in regions if r.page == row.page and r.top - 1 <= row.cy <= r.bottom + 1]
+        if not tables:
+            return row
+        keep = [p for p in row.phrases if all(p.x0 > t.right + 5 or p.x1 < t.left - 5 for t in tables)]
+        if not keep:
+            return None
+        return Row(row.page, [w for p in keep for w in p.words], keep)
 
-    label_rows = [r for r in all_rows if not in_table(r)]
+    label_rows = [r for r in (outside_table(row) for row in all_rows) if r is not None]
     hits = [h for h in find_label_hits(label_rows, ALL_LABELS) if h.field != "ignore"]
     by_field: dict[str, list[LabelHit]] = {}
     for hit in hits:

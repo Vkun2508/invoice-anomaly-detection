@@ -28,6 +28,8 @@ class TableRegion:
     page: int
     top: float       # top of the header row
     bottom: float    # bottom of the last item row
+    left: float = 0.0       # left edge of the first column heading
+    right: float = 1e9      # right edge of the last column heading
 
 
 def _whole_heading(text: str) -> str | None:
@@ -117,7 +119,8 @@ def extract_line_items(rows_by_page: list[list[Row]],
             header, columns = _find_header(header_rows_by_page[page_index])
         if header is None:
             continue
-        region = TableRegion(header.page, header.y0, header.y1)
+        region = TableRegion(header.page, header.y0, header.y1,
+                             min(x0 for x0, _ in columns.values()), max(x1 for _, x1 in columns.values()))
         last_y = header.y1
         for row in (r for r in rows if r.cy > header.y1):
             cells = _assign(row, columns)

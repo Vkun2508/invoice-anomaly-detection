@@ -1,0 +1,233 @@
+file,source_type,field,answer_key,found_on_document,agrees,method,verified_by,date
+test/inv_0003.pdf,text_pdf,invoice_number,GL-00068,GL-00068,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0003.pdf,text_pdf,invoice_date,2026-08-24 (printed '24 Aug 2026'),24 Aug 2026,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0003.pdf,text_pdf,subtotal,20216.44,20216.44,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0003.pdf,text_pdf,tax,3307.46,3307.46,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0003.pdf,text_pdf,total,21682.26,21682.26,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0014.pdf,text_pdf,invoice_number,3133,3133,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0014.pdf,text_pdf,invoice_date,"2026-05-20 (printed 'May 20, 2026')","May 20, 2026",yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0014.pdf,text_pdf,subtotal,1675.55,1675.55,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0014.pdf,text_pdf,tax,123.52,123.52,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0014.pdf,text_pdf,total,1888.07,1888.07,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0018.pdf,text_pdf,invoice_number,QS-2026-065,QS-2026-065,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0018.pdf,text_pdf,invoice_date,2026-10-18 (printed '10/18/2026'),10/18/2026,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0018.pdf,text_pdf,subtotal,9547.51,9547.51,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0018.pdf,text_pdf,tax,847.34,847.34,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0018.pdf,text_pdf,total,10394.85,10394.85,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0019.pdf,text_pdf,invoice_number,WPC0033,WPC0033,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0019.pdf,text_pdf,invoice_date,2026-02-27 (printed '27/02/2026'),27/02/2026,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0019.pdf,text_pdf,subtotal,1848.05,1848.05,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0019.pdf,text_pdf,tax,369.61,369.61,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0019.pdf,text_pdf,total,2217.66,2217.66,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0020.pdf,text_pdf,invoice_number,CFL/26-27/0037,CFL/26-27/0037,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0020.pdf,text_pdf,invoice_date,2026-02-13 (printed '2026-02-13'),2026-02-13,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0020.pdf,text_pdf,subtotal,62939.80,62939.80,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0020.pdf,text_pdf,tax,12330.68,12330.68,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0020.pdf,text_pdf,total,80834.48,80834.48,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0024.pdf,text_pdf,invoice_number,3133,3133,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0024.pdf,text_pdf,invoice_date,2026-07-15 (printed '15-07-2026'),15-07-2026,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0024.pdf,text_pdf,subtotal,80583.47,80583.47,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0024.pdf,text_pdf,tax,14505.02,7252.51 + 7252.51,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0024.pdf,text_pdf,total,95088.00,95088.00,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0027.pdf,text_pdf,invoice_number,1051,1051,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0027.pdf,text_pdf,invoice_date,2026-09-22 (printed '22-09-2026'),22-09-2026,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0027.pdf,text_pdf,subtotal,774196.61,774196.61,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0027.pdf,text_pdf,tax,139355.38,69677.69 + 69677.69,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0027.pdf,text_pdf,total,913552.00,913552.00,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0028.pdf,text_pdf,invoice_number,CFL/26-27/0046,CFL/26-27/0046,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0028.pdf,text_pdf,invoice_date,2026-04-05 (printed '2026-04-05'),2026-04-05,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0028.pdf,text_pdf,subtotal,92598.72,92598.72,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0028.pdf,text_pdf,tax,17999.59,17999.59,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0028.pdf,text_pdf,total,117997.31,117997.31,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0034.pdf,text_pdf,invoice_number,GL-00035,GL-00035,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0034.pdf,text_pdf,invoice_date,2026-01-24 (printed '24 Jan 2026'),24 Jan 2026,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0034.pdf,text_pdf,subtotal,16424.73,16424.73,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0034.pdf,text_pdf,tax,3035.29,3035.29,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0034.pdf,text_pdf,total,19898.02,19898.02,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0037.pdf,text_pdf,invoice_number,WPC0067,WPC0067,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0037.pdf,text_pdf,invoice_date,2026-06-16 (printed '16/06/2026'),16/06/2026,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0037.pdf,text_pdf,subtotal,1491.18,1491.18,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0037.pdf,text_pdf,tax,298.24,298.24,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0037.pdf,text_pdf,total,1789.42,1789.42,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0038.pdf,text_pdf,invoice_number,CFL/26-27/0049,CFL/26-27/0049,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0038.pdf,text_pdf,invoice_date,2026-04-26 (printed '2026-04-26'),2026-04-26,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0038.pdf,text_pdf,subtotal,596672.41,596672.41,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0038.pdf,text_pdf,tax,115789.03,115789.03,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0038.pdf,text_pdf,total,759061.44,759061.44,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0039.pdf,text_pdf,invoice_number,3129,3129,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0039.pdf,text_pdf,invoice_date,"2026-02-23 (printed 'Feb 23, 2026')","Feb 23, 2026",yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0039.pdf,text_pdf,subtotal,1474.75,1474.75,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0039.pdf,text_pdf,tax,109.53,109.53,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0039.pdf,text_pdf,total,1674.28,1674.28,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0040.pdf,text_pdf,invoice_number,CFL/26-27/0060,CFL/26-27/0060,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0040.pdf,text_pdf,invoice_date,2026-10-08 (printed '2026-10-08'),2026-10-08,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0040.pdf,text_pdf,subtotal,77873.20,77873.20,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0040.pdf,text_pdf,tax,15176.38,15176.38,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0040.pdf,text_pdf,total,99489.58,99489.58,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0043.pdf,text_pdf,invoice_number,CFL/26-27/0063,CFL/26-27/0063,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0043.pdf,text_pdf,invoice_date,2026-11-17 (printed '2026-11-17'),2026-11-17,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0043.pdf,text_pdf,subtotal,111942.95,111942.95,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0043.pdf,text_pdf,tax,21538.07,21538.07,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0043.pdf,text_pdf,total,141194.02,141194.02,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0045.pdf,text_pdf,invoice_number,WPC0049,WPC0049,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0045.pdf,text_pdf,invoice_date,2026-05-02 (printed '02/05/2026'),02/05/2026,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0045.pdf,text_pdf,subtotal,2099.07,2099.07,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0045.pdf,text_pdf,tax,419.81,419.81,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0045.pdf,text_pdf,total,2518.88,2518.88,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0050.pdf,text_pdf,invoice_number,RE-2026-0050,RE-2026-0050,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0050.pdf,text_pdf,invoice_date,2026-04-01 (printed '01.04.2026'),01.04.2026,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0050.pdf,text_pdf,subtotal,2052.92,2052.92,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0050.pdf,text_pdf,tax,390.05,390.05,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0050.pdf,text_pdf,total,2442.97,2442.97,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0054.pdf,text_pdf,invoice_number,WPC0052,WPC0052,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0054.pdf,text_pdf,invoice_date,2026-05-11 (printed '11/05/2026'),11/05/2026,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0054.pdf,text_pdf,subtotal,1596.18,1596.18,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0054.pdf,text_pdf,tax,319.24,319.24,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0054.pdf,text_pdf,total,1915.42,1915.42,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0065.pdf,text_pdf,invoice_number,WPC0030,WPC0030,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0065.pdf,text_pdf,invoice_date,2026-01-12 (printed '12/01/2026'),12/01/2026,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0065.pdf,text_pdf,subtotal,10222.52,10222.52,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0065.pdf,text_pdf,tax,2046.50,2046.50,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0065.pdf,text_pdf,total,12279.02,12279.02,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0067.pdf,text_pdf,invoice_number,3125,3125,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0067.pdf,text_pdf,invoice_date,"2026-01-10 (printed 'Jan 10, 2026')","Jan 10, 2026",yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0067.pdf,text_pdf,subtotal,3100.26,3100.26,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0067.pdf,text_pdf,tax,220.59,220.59,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0067.pdf,text_pdf,total,3371.85,3371.85,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0075.pdf,text_pdf,invoice_number,RE-2026-0025,RE-2026-0025,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0075.pdf,text_pdf,invoice_date,2026-02-12 (printed '12.02.2026'),12.02.2026,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0075.pdf,text_pdf,subtotal,2250.75,2250.75,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0075.pdf,text_pdf,tax,427.64,427.64,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0075.pdf,text_pdf,total,2678.39,2678.39,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0079.pdf,text_pdf,invoice_number,WPC0046,WPC0046,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0079.pdf,text_pdf,invoice_date,2026-03-24 (printed '24/03/2026'),24/03/2026,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0079.pdf,text_pdf,subtotal,1711.43,1711.43,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0079.pdf,text_pdf,tax,346.09,346.09,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0079.pdf,text_pdf,total,2076.52,2076.52,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0082.pdf,text_pdf,invoice_number,WPC0076,WPC0076,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0082.pdf,text_pdf,invoice_date,2026-09-03 (printed '03/09/2026'),03/09/2026,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0082.pdf,text_pdf,subtotal,1284.01,1284.01,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0082.pdf,text_pdf,tax,256.80,256.80,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0082.pdf,text_pdf,total,1540.81,1540.81,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0092.pdf,text_pdf,invoice_number,GL-00087,GL-00087,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0092.pdf,text_pdf,invoice_date,2026-10-20 (printed '20 Oct 2026'),20 Oct 2026,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0092.pdf,text_pdf,subtotal,18089.63,18089.63,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0092.pdf,text_pdf,tax,3306.17,3306.17,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0092.pdf,text_pdf,total,21673.80,21673.80,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0093.pdf,text_pdf,invoice_number,SE/2026/0061,SE/2026/0061,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0093.pdf,text_pdf,invoice_date,2026-11-08 (printed '08/11/2026'),08/11/2026,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0093.pdf,text_pdf,subtotal,38793.21,38793.21,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0093.pdf,text_pdf,tax,6982.78,6982.78,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0093.pdf,text_pdf,total,45775.99,45775.99,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0106.pdf,text_pdf,invoice_number,RE-2026-0031,RE-2026-0031,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0106.pdf,text_pdf,invoice_date,2026-02-26 (printed '26.02.2026'),26.02.2026,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0106.pdf,text_pdf,subtotal,2864.16,2864.16,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0106.pdf,text_pdf,tax,544.19,544.19,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0106.pdf,text_pdf,total,3408.35,3408.35,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0107.pdf,text_pdf,invoice_number,WPC0057,WPC0057,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0107.pdf,text_pdf,invoice_date,2026-05-27 (printed '27/05/2026'),27/05/2026,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0107.pdf,text_pdf,subtotal,2385.30,2385.30,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0107.pdf,text_pdf,tax,479.46,479.46,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0107.pdf,text_pdf,total,2790.78,2790.78,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0113.pdf,text_pdf,invoice_number,SE/2026/0064,SE/2026/0064,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0113.pdf,text_pdf,invoice_date,2026-11-19 (printed '19/11/2026'),19/11/2026,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0113.pdf,text_pdf,subtotal,41989.98,41989.98,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0113.pdf,text_pdf,tax,7558.20,7558.20,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0113.pdf,text_pdf,total,49548.18,49548.18,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0114.pdf,text_pdf,invoice_number,CFL/26-27/0033,CFL/26-27/0033,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0114.pdf,text_pdf,invoice_date,2026-02-03 (printed '2026-02-03'),2026-02-03,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0114.pdf,text_pdf,subtotal,94829.95,94829.95,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0114.pdf,text_pdf,tax,17810.27,17810.27,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0114.pdf,text_pdf,total,116756.22,116756.22,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0116.pdf,text_pdf,invoice_number,CFL/26-27/0055,CFL/26-27/0055,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0116.pdf,text_pdf,invoice_date,2026-07-11 (printed '2026-07-11'),2026-07-11,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0116.pdf,text_pdf,subtotal,78269.92,78269.92,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0116.pdf,text_pdf,tax,14811.29,14811.29,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0116.pdf,text_pdf,total,97096.21,97096.21,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0124.pdf,text_pdf,invoice_number,QS-2026-029,QS-2026-029,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0124.pdf,text_pdf,invoice_date,(not printed),,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0124.pdf,text_pdf,subtotal,8797.66,8797.66,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0124.pdf,text_pdf,tax,780.79,780.79,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0124.pdf,text_pdf,total,9578.45,9578.45,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0130.pdf,text_pdf,invoice_number,WPC0043,WPC0043,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0130.pdf,text_pdf,invoice_date,2026-03-08 (printed '08/03/2026'),08/03/2026,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0130.pdf,text_pdf,subtotal,1115.40,1115.40,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0130.pdf,text_pdf,tax,223.08,223.08,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0130.pdf,text_pdf,total,1338.48,1338.48,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0131.pdf,text_pdf,invoice_number,CFL/26-27/0030,CFL/26-27/0030,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0131.pdf,text_pdf,invoice_date,2026-01-06 (printed '2026-01-06'),2026-01-06,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0131.pdf,text_pdf,subtotal,104728.66,104728.66,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0131.pdf,text_pdf,tax,19878.60,19878.60,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0131.pdf,text_pdf,total,130315.26,130315.26,yes,text layer,scripts/04_verify_answer_key.py,2026-12-20
+test/inv_0104.jpg,image,invoice_number,3139,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0104.jpg,image,invoice_date,"2026-06-01 (printed 'Jun 01, 2026')",same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0104.jpg,image,currency,USD,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0104.jpg,image,subtotal,1681.77,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0104.jpg,image,tax,121.92,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0104.jpg,image,total,1863.69,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0068.jpg,image,invoice_number,3151,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0068.jpg,image,invoice_date,"2026-06-21 (printed 'Jun 21, 2026')",same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0068.jpg,image,currency,INR,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0068.jpg,image,subtotal,179767.92,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0068.jpg,image,tax,13042.32,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0068.jpg,image,total,199361.24,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0026.jpg,image,invoice_number,1018,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0026.jpg,image,invoice_date,2026-03-23 (printed '23-03-2026'),same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0026.jpg,image,currency,INR,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0026.jpg,image,subtotal,117256.93,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0026.jpg,image,tax,21106.24,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0026.jpg,image,total,130062.22,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0013.pdf,scanned_pdf,invoice_number,1014,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0013.pdf,scanned_pdf,invoice_date,2026-02-03 (printed '03-02-2026'),same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0013.pdf,scanned_pdf,currency,INR,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0013.pdf,scanned_pdf,subtotal,115220.01,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0013.pdf,scanned_pdf,tax,20739.60,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0013.pdf,scanned_pdf,total,135960.00,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0007.pdf,scanned_pdf,invoice_number,GL-00082,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0007.pdf,scanned_pdf,invoice_date,2026-10-11 (printed '11 Oct 2026'),same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0007.pdf,scanned_pdf,currency,INR,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0007.pdf,scanned_pdf,subtotal,11699.18,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0007.pdf,scanned_pdf,tax,2159.67,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0007.pdf,scanned_pdf,total,14157.85,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0069.png,image,invoice_number,GL-00069,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0069.png,image,invoice_date,2026-10-01 (printed '01 Oct 2026'),same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0069.png,image,currency,INR,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0069.png,image,subtotal,18841.81,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0069.png,image,tax,3461.73,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0069.png,image,total,22693.54,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0005.pdf,scanned_pdf,invoice_number,CFL/26-27/0031,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0005.pdf,scanned_pdf,invoice_date,2026-01-30 (printed '2026-01-30'),same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0005.pdf,scanned_pdf,currency,INR,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0005.pdf,scanned_pdf,subtotal,73198.86,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0005.pdf,scanned_pdf,tax,(not printed),not on the page,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0005.pdf,scanned_pdf,total,92256.95,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0012.pdf,scanned_pdf,invoice_number,CFL/26-27/0058,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0012.pdf,scanned_pdf,invoice_date,2026-08-26 (printed '2026-08-26'),same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0012.pdf,scanned_pdf,currency,INR,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0012.pdf,scanned_pdf,subtotal,84087.64,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0012.pdf,scanned_pdf,tax,16068.18,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0012.pdf,scanned_pdf,total,105335.82,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0004.pdf,scanned_pdf,invoice_number,QS-2026-027,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0004.pdf,scanned_pdf,invoice_date,2026-01-09 (printed '01/09/2026'),same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0004.pdf,scanned_pdf,currency,USD,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0004.pdf,scanned_pdf,subtotal,5633.13,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0004.pdf,scanned_pdf,tax,499.94,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0004.pdf,scanned_pdf,total,6133.07,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0100.pdf,scanned_pdf,invoice_number,QS-2026-019,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0100.pdf,scanned_pdf,invoice_date,2026-01-05 (printed '01/05/2026'),same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0100.pdf,scanned_pdf,currency,USD,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0100.pdf,scanned_pdf,subtotal,6232.27,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0100.pdf,scanned_pdf,tax,497.80,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0100.pdf,scanned_pdf,total,6106.84,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0017.jpg,image,invoice_number,WPC0072,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0017.jpg,image,invoice_date,2026-09-03 (printed '03/09/2026'),same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0017.jpg,image,currency,GBP,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0017.jpg,image,subtotal,1243.25,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0017.jpg,image,tax,248.65,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0017.jpg,image,total,1491.90,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0133.pdf,scanned_pdf,invoice_number,WPC0062,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0133.pdf,scanned_pdf,invoice_date,2026-06-08 (printed '08/06/2026'),same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0133.pdf,scanned_pdf,currency,GBP,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0133.pdf,scanned_pdf,subtotal,1924.93,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0133.pdf,scanned_pdf,tax,384.99,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0133.pdf,scanned_pdf,total,2309.92,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20

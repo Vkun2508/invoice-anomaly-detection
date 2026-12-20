@@ -193,7 +193,39 @@ Test on a small set of real, anonymised invoices; learn label positions per vend
 use a layout-aware model (e.g. a document-understanding transformer) for line items on scans; add a
 Tesseract model trained with the ₹ sign; and send every repaired invoice to the queue at low priority.
 
-## Results (filled in after the single test run)
+## Results (held-out test set, rules frozen before the run)
 
 **35. What are your headline numbers?**
-_See `reports/test/summary.md`. To be filled in after the frozen test run._
+On the 61 held-out test invoices, 84% of fields were right on text PDFs and 82% on scans. On the four
+layouts the rules were tuned on, that's 100% and 98%; on the two layouts never seen before, 71% and 61%.
+7 of 11 planted duplicates, arithmetic errors and high amounts were caught, with 1 false alarm, plus all 6
+missing or unreadable fields. Both decoys were correctly left alone.
+
+**36. Why so much worse on the unseen layouts?**
+Rule-based extraction relies on labels and positions it has seen. Layout F prints the totals as a band with
+the values further below the labels than the rules looked, and layout D prints the invoice details in a
+sidebar next to the table (in white on black on the scans). The pipeline didn't guess there: it reported
+the fields as missing or unreadable, so they went to a person. That's why the precision of those flags is
+low (false alarms), while their recall is 100%.
+
+**37. Did you change anything after seeing the test results?**
+Yes, two general fixes (look a bit further below a label; leave only the table's own words out of the label
+search). They're reported separately as "after the fixes": 94% of test fields right, text PDFs 100%. They
+are not the official result, because they were made after seeing the test set. The official numbers can be
+reproduced from the `rules-frozen` git tag.
+
+**38. Why is precision for missing/unreadable fields so low?**
+When the pipeline can't find a value on an unfamiliar layout, it raises "missing" or "unreadable" instead of
+guessing. On the test set that's 68 false alarms, all on the two unseen layouts, but no wrong value slipped
+through unflagged. For AP, a false alarm costs a minute of checking; a silently wrong total costs money.
+
+**39. How do you know your answer key is right?**
+All 160 key values on the 32 test text PDFs were checked against the PDFs' own text layer by a script, and
+all agree. 12 scans (72 values) were compared by eye, and all agree. 10 more scans are on a spot-check list
+(`docs/SPOT_CHECK.md`).
+
+**40. What did the code review before the freeze find?**
+Two blockers. First, the ₹ repair could turn a round amount like ₹300.00 into ₹0.00 and hide a real error.
+Second, nothing was committed yet, so the freeze couldn't be proven. Plus ten smaller issues: decimal tax
+rates like 8.875% were misread, repairs weren't visible in the review queue, and some labels could be
+mistaken on new layouts. All the important ones were fixed before the freeze, with tests.

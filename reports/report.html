@@ -1,0 +1,567 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><title>Invoice Processing - Evaluation Report</title><link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;600&family=Source+Serif+4:wght@600;700&display=swap'><style>
+@page { size: A4; margin: 18mm 17mm 18mm 17mm; }
+:root { --paper:#FFFFFF; --ink:#1F2328; --muted:#5B6168; --rule:#E3DDD2; --tint:#F6F2EA; --red:#1F5C8A; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin:0; background:var(--paper); color:var(--ink);
+       font: 10.5pt/1.55 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+h1, h2, h3 { font-family: "Source Serif 4", Cambria, Georgia, serif; color: var(--ink); line-height: 1.2; }
+h1 { font-size: 22pt; margin: 0 0 6pt; }
+h2 { font-size: 15pt; margin: 20pt 0 6pt; break-after: avoid; }
+h3 { font-size: 11.5pt; margin: 14pt 0 4pt; break-after: avoid; }
+p, li { orphans: 3; widows: 3; }
+p { margin: 0 0 7pt; }
+ul, ol { margin: 0 0 8pt; padding-left: 16pt; }
+a { color: var(--red); text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: 9pt; background: var(--tint); padding: 0 3px; border-radius: 3px; }
+pre { background: var(--tint); padding: 8pt 10pt; border-radius: 6px; font-size: 8.5pt; line-height: 1.4; white-space: pre-wrap; break-inside: avoid; }
+pre code { background: none; padding: 0; }
+table { border-collapse: collapse; width: 100%; margin: 6pt 0 10pt; font-size: 9pt; break-inside: avoid;
+        font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 4pt 6pt; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-weight: 600; border-bottom: 1.5px solid var(--ink); }
+img { max-width: 100%; display: block; margin: 6pt auto 2pt; break-inside: avoid; }
+img + em, p > em:only-child { display: block; text-align: center; color: var(--muted); font-size: 8.5pt; margin-bottom: 8pt; }
+blockquote { margin: 8pt 0; padding: 6pt 10pt; background: var(--tint); border-radius: 6px; }
+blockquote p:last-child { margin: 0; }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 14pt 0; }
+.cover { height: 255mm; display: flex; flex-direction: column; justify-content: space-between; break-after: page; }
+.cover .kicker { font-family: "IBM Plex Mono", Consolas, monospace; font-size: 9pt; letter-spacing: .08em;
+                 text-transform: uppercase; color: var(--red); }
+.cover h1 { font-size: 34pt; margin: 10pt 0 12pt; max-width: 15ch; }
+.cover .lede { font-size: 12.5pt; color: var(--muted); max-width: 52ch; }
+.cover .byline { font-size: 11pt; border-top: 1px solid var(--rule); padding-top: 10pt; }
+.cover .byline strong { font-weight: 600; }
+</style></head><body>
+<section class="cover">
+  <div>
+    <div class="kicker">Evaluation report</div>
+    <h1>Automated Invoice Processing and Anomaly Detection</h1>
+    <p class="lede">A Python pipeline that turns invoice PDFs and scans into structured records and flags
+    duplicates, arithmetic errors, unusually high amounts and missing or unreadable fields for an
+    accounts-payable reviewer, each with a plain-English reason.</p>
+  </div>
+  <div class="byline"><strong>Vinochan R</strong> &nbsp;·&nbsp; Persevex AI Internship</div>
+</section>
+<main><h2>Summary</h2>
+<p>The pipeline reads invoice PDFs and scans, extracts the vendor, invoice number, date, currency, subtotal,
+tax, total and line items, and sends invoices with problems to a review queue. Each flag carries a
+plain-English reason. It was tuned on 73 development invoices. The rules were then frozen with a git tag,
+and the pipeline ran <strong>once</strong> on 61 held-out test invoices. Two of the six test layouts had never been
+seen during tuning.</p>
+<table>
+<thead>
+<tr>
+<th>Held-out test set (frozen rules)</th>
+<th>Text PDFs (32)</th>
+<th>Scans (29)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>All seven fields right, field by field</td>
+<td><strong>84%</strong></td>
+<td><strong>82%</strong></td>
+</tr>
+<tr>
+<td>... on the 4 layouts seen in tuning (15 + 17 invoices)</td>
+<td>100%</td>
+<td>98%</td>
+</tr>
+<tr>
+<td>... on the 2 layouts never seen (17 + 12 invoices)</td>
+<td>71%</td>
+<td>61%</td>
+</tr>
+<tr>
+<td>Planted problems caught (duplicates, arithmetic, high amounts)</td>
+<td>7 of 11</td>
+<td></td>
+</tr>
+<tr>
+<td>Missing / unreadable fields caught</td>
+<td>6 of 6</td>
+<td></td>
+</tr>
+<tr>
+<td>Decoys correctly <em>not</em> flagged</td>
+<td>2 of 2</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><em>The seen/unseen split by file type is computed from the frozen outputs (<code>reports/test/frozen_outputs/</code>) with the
+scorer's own matching rules; section 3 gives the standard groups.</em></p>
+<p><strong>The short version:</strong> on layouts it was tuned for, the pipeline is close to perfect, on text PDFs and scans
+alike. On two unfamiliar layouts it misses fields. Every miss is caught as "missing" or "unreadable" rather
+than read wrongly, so it causes false alarms in the review queue, not silent errors. Two general fixes
+made after the test run (section 7, reported separately) raise test accuracy from 83% to 94%. They are
+reported but are not the official result.</p>
+<h2>1. Data</h2>
+<p>All invoices are synthetic, made by <code>scripts/01_generate_invoices.py</code> (fixed seed, so every run makes the
+same files). Real invoices contain private company data and have no answer key; synthetic ones let us know
+every true value and every planted problem.</p>
+<ul>
+<li><strong>9 fictional vendors</strong> in <strong>6 layouts</strong> (A to F), <strong>4 currencies</strong> (INR, USD, EUR, GBP), 5 date styles and
+  Indian, US and European number formats. The vendors also differ in their tax styles: GST, CGST + SGST,
+  IGST, VAT, US sales tax and none.</li>
+<li><strong>Formats:</strong></li>
+<li><strong>Text PDFs</strong> (55%) carry a real text layer.</li>
+<li><strong>Scans</strong> (45%) are pages rendered to images, then tilted, blurred, given noise and JPEG artefacts, and
+    saved as JPG/PNG or as image-only PDFs.</li>
+<li><strong>Planted problems:</strong></li>
+<li>duplicates: exact re-sends, re-scans of a PDF, a re-typed number ("SE/2026/0041" vs "SE-2026-41") and a
+    revised copy</li>
+<li>altered amounts: wrong total, wrong line amount, wrong subtotal</li>
+<li>unusually high totals (4 to 10 times the vendor's usual amount)</li>
+<li>missing fields</li>
+<li>coffee stains over a value</li>
+<li><strong>Decoys</strong> that must not be flagged: the same invoice number at two different vendors, a large invoice in a
+  different currency, a vendor with too little history, and correct invoices with discounts, fees and
+  round-off.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Split</th>
+<th>Invoices</th>
+<th>Text PDF</th>
+<th>Scanned PDF</th>
+<th>Image</th>
+<th>Duplicates</th>
+<th>Arithmetic</th>
+<th>High amount</th>
+<th>Missing</th>
+<th>Unreadable</th>
+<th>Decoys</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dev (tuning)</td>
+<td>73</td>
+<td>39</td>
+<td>17</td>
+<td>17</td>
+<td>8</td>
+<td>6</td>
+<td>3</td>
+<td>6</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Test (held out)</td>
+<td>61</td>
+<td>32</td>
+<td>16</td>
+<td>13</td>
+<td>4</td>
+<td>4</td>
+<td>3</td>
+<td>4</td>
+<td>2</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+<p>Layouts D (Coastal Freight, V04) and F (Wexcombe Print, V08) appear <strong>only in the test set</strong>, to measure how
+the rules cope with layouts they were never tuned on.</p>
+<p><strong>Verifying the answer key.</strong> The generator writes the answer key, so a generator bug would make every score
+wrong. The test key was therefore checked against the documents themselves:</p>
+<ul>
+<li><strong>All 32 test text PDFs:</strong> checked against their own text layer by <code>scripts/04_verify_answer_key.py</code>. That's
+  160 values (invoice number, printed date, subtotal, tax, total), and all 160 agree. Two split taxes were
+  confirmed as CGST + SGST halves.</li>
+<li><strong>12 test scans, covering all six layouts:</strong> compared with the key by eye, 72 values, all agreeing. This
+  check was done by the AI coding assistant used on the project.</li>
+<li><strong>10 more scans:</strong> listed for a human spot-check in <code>docs/SPOT_CHECK.md</code>.</li>
+</ul>
+<p>Every check is recorded in <code>data/truth/verified.csv</code>.</p>
+<h2>2. Method</h2>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>How</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Read</td>
+<td>PyMuPDF reads the text layer. A page with under 20 characters of text is rendered at 300 DPI, cleaned up (greyscale, deskew, median filter, contrast) and read by Tesseract 5 twice: layout mode 3 suits header fields, mode 6 suits tables.</td>
+</tr>
+<tr>
+<td>Extract</td>
+<td>Words → rows → phrases. Find labels (synonyms in <code>config.py</code>). Take the value after the label, to its right, or below it in the same column. The longest label wins ("Subtotal" beats "Total"). The vendor is fuzzy-matched against the vendor master. Line items come from the table found by its column headings.</td>
+</tr>
+<tr>
+<td>Normalise</td>
+<td>Dates → ISO, using the vendor's day/month order. Amounts → exact <code>Decimal</code> (the last separator followed by exactly 3 digits marks thousands). Currency → ISO code. Matching keys for invoice numbers and vendor names.</td>
+</tr>
+<tr>
+<td>Scan safeguards</td>
+<td>When a label's value is missing, the box next to or under the label is re-read on its own. A ₹ sign misread as a leading 2, 3 or 7 is repaired <strong>only if the invoice then adds up</strong>. Every repair is logged and sent to the queue at low priority.</td>
+</tr>
+<tr>
+<td>Check</td>
+<td>Missing/unreadable fields · duplicates (same vendor <strong>and</strong> invoice-number key) · arithmetic (qty × rate, lines vs subtotal, subtotal − discount + fees + tax ± round-off vs total, tax vs rate; small rounding tolerances) · high amount (&gt; 2× the vendor's median in the same currency <strong>and</strong> robust z &gt; 3.5, only with ≥ 5 other invoices).</td>
+</tr>
+<tr>
+<td>Export</td>
+<td><code>invoices.csv</code>, <code>line_items.csv</code>, <code>review_queue.csv</code> (priority, file, flagged fields, reasons, related file), <code>flags.csv</code>.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Process.</strong> All rules were tuned on dev only. A blind code review by a second model before the freeze found
+two blockers and ten other issues. Both blockers and most of the rest were fixed; the others are listed under
+limitations. The rules were then frozen (<code>git tag rules-frozen</code>) and the
+test set was scored once. The pipeline processes dev and test in one batch, as an AP team would, so the
+duplicate and high-amount checks see all invoices received; only the scoring is split.</p>
+<h2>3. Extraction accuracy (held-out test set, frozen rules)</h2>
+<p>Share of invoices where the normalised value equals the answer key. Amounts must match to the cent, dates
+in ISO form, the invoice number by its matching key, and the vendor by its master ID. When a field is truly
+absent or stained, "missing"/"unreadable" counts as correct.</p>
+<table>
+<thead>
+<tr>
+<th>Group</th>
+<th>n</th>
+<th>Vendor</th>
+<th>Invoice no.</th>
+<th>Date</th>
+<th>Currency</th>
+<th>Subtotal</th>
+<th>Tax</th>
+<th>Total</th>
+<th>All</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Text PDF</strong></td>
+<td>32</td>
+<td>100%</td>
+<td>100%</td>
+<td>75%</td>
+<td>100%</td>
+<td>72%</td>
+<td>72%</td>
+<td>72%</td>
+<td><strong>84%</strong></td>
+</tr>
+<tr>
+<td><strong>Scan</strong></td>
+<td>29</td>
+<td>100%</td>
+<td>79%</td>
+<td>66%</td>
+<td>100%</td>
+<td>76%</td>
+<td>76%</td>
+<td>79%</td>
+<td><strong>82%</strong></td>
+</tr>
+<tr>
+<td>Scanned PDF</td>
+<td>16</td>
+<td>100%</td>
+<td>75%</td>
+<td>50%</td>
+<td>100%</td>
+<td>81%</td>
+<td>75%</td>
+<td>81%</td>
+<td>80%</td>
+</tr>
+<tr>
+<td>Image (JPG/PNG)</td>
+<td>13</td>
+<td>100%</td>
+<td>85%</td>
+<td>85%</td>
+<td>100%</td>
+<td>69%</td>
+<td>77%</td>
+<td>77%</td>
+<td>85%</td>
+</tr>
+<tr>
+<td>Seen layouts</td>
+<td>32</td>
+<td>100%</td>
+<td>100%</td>
+<td>91%</td>
+<td>100%</td>
+<td>100%</td>
+<td>100%</td>
+<td>100%</td>
+<td>99%</td>
+</tr>
+<tr>
+<td><strong>Unseen layouts</strong></td>
+<td>29</td>
+<td>100%</td>
+<td>79%</td>
+<td>48%</td>
+<td>100%</td>
+<td>45%</td>
+<td>45%</td>
+<td>48%</td>
+<td><strong>66%</strong></td>
+</tr>
+<tr>
+<td>All</td>
+<td>61</td>
+<td>100%</td>
+<td>90%</td>
+<td>70%</td>
+<td>100%</td>
+<td>74%</td>
+<td>74%</td>
+<td>75%</td>
+<td>83%</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Field accuracy, text PDFs vs scans" src="test/figures/accuracy_by_field.png" />
+<em>Test set, frozen rules. Percentages are shown only for the bars below 100%; every value is in the table above.</em></p>
+<ul>
+<li><strong>Invoice number:</strong> exact characters (not just the key) for 53 of 59 = 90%.</li>
+<li><strong>Other money fields:</strong> discount, fees and round-off are right on 100%, 90% and 100% of invoices.</li>
+<li><strong>Line items:</strong> the number of lines is right on 75% of text PDFs and 48% of scans; all three numbers are
+  right on 80% and 57% of lines.</li>
+</ul>
+<p>On dev, where the rules were tuned, every field scored 100% for both text PDFs and scans (<code>reports/dev/</code>).</p>
+<h2>4. Anomaly flags (held-out test set, frozen rules)</h2>
+<table>
+<thead>
+<tr>
+<th>Flag type</th>
+<th>Caught</th>
+<th>False alarms</th>
+<th>Missed</th>
+<th>Precision</th>
+<th>Recall</th>
+<th>F1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Duplicate</td>
+<td>3</td>
+<td>0</td>
+<td>1</td>
+<td>100%</td>
+<td>75%</td>
+<td>86%</td>
+</tr>
+<tr>
+<td>Arithmetic</td>
+<td>2</td>
+<td>0</td>
+<td>2</td>
+<td>100%</td>
+<td>50%</td>
+<td>67%</td>
+</tr>
+<tr>
+<td>High amount</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>67%</td>
+<td>67%</td>
+<td>67%</td>
+</tr>
+<tr>
+<td>Missing field</td>
+<td>4</td>
+<td>18</td>
+<td>0</td>
+<td>18%</td>
+<td>100%</td>
+<td>31%</td>
+</tr>
+<tr>
+<td>Unreadable field</td>
+<td>1</td>
+<td>51</td>
+<td>1</td>
+<td>2%</td>
+<td>50%</td>
+<td>4%</td>
+</tr>
+<tr>
+<td>Missing <em>or</em> unreadable</td>
+<td>6</td>
+<td>68</td>
+<td>0</td>
+<td>8%</td>
+<td>100%</td>
+<td>15%</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Decoys:</strong> both test decoys were correctly not flagged: the same number at two vendors, and a large
+  invoice in a different currency.</li>
+<li><strong>Review load:</strong> 17 of the 40 clean test invoices (42%) still went to the review queue, all of them on the
+  two unseen layouts, because of fields the pipeline couldn't find there.</li>
+<li><strong>Check coverage:</strong> the total and tax check could run on 72% of text PDFs and 69% of scans. The line checks
+  could run on 75% and 55%. The high-amount check could run on 98% of invoices.</li>
+</ul>
+<h2>5. False alarms and misses, by type</h2>
+<p>Every case is listed in <code>reports/test/failure_cases.md</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Outcome</th>
+<th>Count</th>
+<th>Cause</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Unreadable field</td>
+<td>false alarm</td>
+<td>35 on text PDFs</td>
+<td><strong>Layout F's totals band</strong> (example 1): the labels sit in a row with the values about 29 pt below, beyond the 27 pt "look below" reach. The subtotal, tax and total were found as labels but read as "unreadable" on all 9 layout F text PDFs (27 cases), plus the invoice date on all 8 layout D text PDFs, whose details sit in a sidebar (example 2).</td>
+</tr>
+<tr>
+<td>Unreadable / missing field</td>
+<td>false alarm</td>
+<td>34 on scans</td>
+<td><strong>Layout D's scans</strong> print the invoice details as white text on a black sidebar (example 3), and <strong>layout F's scans</strong> use a spaced-out monospaced font that splits "Invoice Number" and "VAT Reg." into separate words (example 4). Labels or values are lost, so the fields come out missing or unreadable.</td>
+</tr>
+<tr>
+<td>Arithmetic</td>
+<td>missed ×2</td>
+<td>2</td>
+<td>Both on layout F text PDFs: the totals band wasn't read, so the arithmetic check couldn't run. The note "total check not run: missing subtotal, tax, total" was recorded, but nothing was flagged.</td>
+</tr>
+<tr>
+<td>High amount</td>
+<td>missed ×1</td>
+<td>1</td>
+<td>Same cause: the total of a layout F invoice wasn't read, so it couldn't be compared.</td>
+</tr>
+<tr>
+<td>High amount</td>
+<td>false alarm ×1</td>
+<td>1</td>
+<td>A layout D scan where OCR read <strong>₹92,256.95 as 7,92,256.95</strong> (the ₹ sign read as a 7). The ₹ repair needs the invoice's own arithmetic to confirm a change. This invoice deliberately leaves out the tax line, so the repair couldn't confirm it, and the inflated total looked 6.8× the vendor's usual amount.</td>
+</tr>
+<tr>
+<td>Duplicate</td>
+<td>missed ×1</td>
+<td>1</td>
+<td>A layout D re-scan: its invoice number sits in the white-on-black sidebar and wasn't read, so the copy couldn't be matched to the original.</td>
+</tr>
+<tr>
+<td>Unreadable field</td>
+<td>missed ×1</td>
+<td>1</td>
+<td>A stain over a layout F scan's invoice number was reported as "missing" rather than "unreadable": the label itself wasn't recognised. The field still went to review, so the combined metric counts it as caught.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Pattern.</strong> Every error traces to the two unseen layouts, plus one ₹ misread. When the pipeline can't find
+a value, it says so instead of guessing. That's why precision for missing/unreadable fields is low (false
+alarms) while recall is 100% and no wrong value went unflagged.</p>
+<h2>6. Failure examples</h2>
+<p><strong>Example 1: totals printed as a band (layout F, text PDF).</strong> The labels are on one row and the values about
+29 pt lower. The "look below" rule stopped at 27 pt, so the subtotal, tax and total came out as
+"unreadable".</p>
+<p><img alt="Layout F totals band" src="figures/fail_totals_band.png" /></p>
+<p><strong>Example 2: invoice details in a sidebar next to the table (layout D, text PDF).</strong> The date "2026-02-13"
+sits on the same line as the table's column headings. The rule "leave the table out of the label search"
+removed whole rows, and the date was removed with them.</p>
+<p><img alt="Layout D sidebar" src="figures/fail_sidebar.png" /></p>
+<p><strong>Example 3: white text on a black panel (layout D, scan).</strong> Tesseract is trained on dark text on light
+paper: the invoice date was lost on 6 of the 7 layout D scans, and the invoice number on 3 of 7. The ₹ in "₹92,256.95" was also read as a
+7. Without a tax line to cross-check, the repair couldn't confirm the correction, which caused the one
+high-amount false alarm.</p>
+<p><img alt="Layout D scan, inverted sidebar" src="figures/fail_inverted_sidebar.png" /></p>
+<p><strong>Example 4: a spaced-out monospaced font (layout F, scan).</strong> OCR leaves wide gaps between the words, so
+"Invoice Number" becomes two separate phrases. "Invoice" alone matches the ignore list (as in "TAX
+INVOICE"), so the invoice number label wasn't found on any of the 5 layout F scans.</p>
+<p><img alt="Layout F scan, monospaced labels" src="figures/fail_monospace_labels.png" /></p>
+<p><strong>Example 5: a shaded table header on a ruled table (layout A, scans).</strong> Both OCR readings garble the grey
+header band, so no line items were extracted from any of the 8 layout A test scans. The arithmetic total and tax checks still
+run, because they don't need the table.</p>
+<p><img alt="Layout A scan, shaded header" src="figures/fail_shaded_header.png" /></p>
+<h2>7. After the test run (post-freeze; not the official result)</h2>
+<p>Two general fixes were made after the official run, for examples 1 and 2:</p>
+<ul>
+<li>The "look below" reach was raised from 27 to 36 pt.</li>
+<li>Only the words inside the table's width are now left out of the label search, so sidebar text survives.</li>
+</ul>
+<p>They are kept in the final code, but they were made <strong>after seeing the test results</strong>. So the numbers below
+are optimistic and are reported separately (<code>reports/test_after_fix/</code>). The frozen results can be
+reproduced from the <code>rules-frozen</code> tag, and the frozen outputs are kept in <code>reports/test/frozen_outputs/</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Test set</th>
+<th>Text PDF, all fields</th>
+<th>Scan, all fields</th>
+<th>Unseen layouts</th>
+<th>Arithmetic recall</th>
+<th>High amount P / R</th>
+<th>Clean invoices sent to review</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Frozen (official)</td>
+<td>84%</td>
+<td>82%</td>
+<td>66%</td>
+<td>50%</td>
+<td>67% / 67%</td>
+<td>42%</td>
+</tr>
+<tr>
+<td>After the two fixes</td>
+<td><strong>100%</strong></td>
+<td>87%</td>
+<td>88%</td>
+<td><strong>100%</strong></td>
+<td>75% / 100%</td>
+<td>18%</td>
+</tr>
+</tbody>
+</table>
+<p>Dev results are unchanged by the fixes. Examples 3, 4 and 5 are <strong>not</strong> fixed; they are the next steps below.</p>
+<h2>8. Limitations</h2>
+<ul>
+<li><strong>Synthetic data.</strong> The invoices are tidier than real mail: no handwriting, no folded or photographed
+  pages, no multi-invoice PDFs, English only.</li>
+<li><strong>Rule-based layout reading.</strong> The pipeline relies on label synonyms and table headings, so a new layout
+  can need new synonyms. The unseen-layout gap (99% vs 66%) shows this directly.</li>
+<li><strong>The ₹ repair.</strong> It fixes a common OCR misread, but an alteration that is <em>exactly</em> an added leading 2, 3
+  or 7 (₹9,585 → ₹39,585) would look the same. Repairs run only on scans of rupee invoices, are logged, and
+  are always sent to the queue at low priority.</li>
+<li><strong>Line items on scans</strong> are less reliable than header fields. On scans, line-level arithmetic is reported
+  only when the rest of the table confirms the OCR reading; otherwise it is recorded as "not run".</li>
+<li><strong>Other gaps:</strong></li>
+<li>Invoice-number keys ignore punctuation, so "INV-1-23" and "INV-12-3" would match.</li>
+<li>A scanned PDF that already carries an OCR text layer is treated as a text PDF.</li>
+</ul>
+<h2>9. Next steps</h2>
+<ol>
+<li>Invert dark regions before OCR (example 3).</li>
+<li>Match labels across neighbouring phrases, so spaced-out labels are found (example 4).</li>
+<li>Learn each vendor's label positions from its past invoices.</li>
+<li>Use a layout-aware document model for line items on scans (example 5).</li>
+<li>Use a Tesseract model trained with the ₹ sign.</li>
+<li>Test on a small set of real, anonymised invoices.</li>
+</ol>
+<h2>Reproducing these numbers</h2>
+<pre><code class="language-bash">python run_pipeline.py --input data/invoices --out outputs   # all 134 invoices in one batch
+python scripts/02_evaluate.py --split test                   # -&gt; reports/test/
+python scripts/04_verify_answer_key.py                       # answer-key check
+git checkout rules-frozen                                    # the exact code behind the official numbers
+</code></pre></main></body></html>

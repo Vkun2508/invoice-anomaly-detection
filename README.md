@@ -68,12 +68,27 @@ reasons. `samples/expected.csv` says what each sample is meant to show.
 ```bash
 python scripts/01_generate_invoices.py                # (optional) rebuild the synthetic invoices; same seed = same files
 python run_pipeline.py --input data/invoices --out outputs
-python scripts/02_evaluate.py --split test            # scores on the held-out test invoices
-python scripts/03_build_report.py                     # rebuilds reports/Evaluation_Report.pdf
+python scripts/02_evaluate.py --split test            # scores the current code -> reports/test_after_fix/
+python scripts/02_evaluate.py --split test --outputs reports/test/frozen_outputs   # official results -> reports/test/
+python scripts/04_verify_answer_key.py                # checks the test answer key against the PDFs' text layer
+python scripts/03_build_report.py                     # rebuilds reports/Evaluation_Report.pdf from reports/report.md
 python -m pytest                                      # automatic checks
 ```
 The first full run OCRs every scan (a few minutes). Results are cached in `data/cache/`, so later runs
 take seconds.
+
+## Results (held-out test set)
+
+| Share of fields read correctly | Text PDFs (32) | Scans (29) |
+|---|---|---|
+| **Official run, rules frozen**: all test invoices | **84%** | **82%** |
+| ... on the 4 layouts seen during tuning | 100% | 98% |
+| ... on the 2 layouts never seen during tuning | 71% | 61% |
+| After two fixes made post-freeze (reported separately) | 100% | 87% |
+
+In the official run, 7 of the 11 planted duplicates, arithmetic errors and high amounts were caught, with
+1 false alarm. All 6 missing or unreadable fields were caught, and both decoys were correctly left alone.
+Full tables, the false alarms and misses by type, and failure examples are in `reports/Evaluation_Report.pdf`.
 
 ## Outputs
 
@@ -102,25 +117,43 @@ All thresholds and label words live in `invoice_pipeline/config.py`.
 - `docs/DATASET_SPEC.md`: how the synthetic invoices are made: 9 fictional vendors, 6 layouts,
   4 currencies, text PDFs and degraded scans, planted duplicates, altered amounts, unusually high totals,
   missing and smudged fields, plus decoys that must **not** be flagged.
-- `data/truth/`: the answer keys. `verified.csv` records which values were checked by hand against the
-  documents.
+- `data/truth/`: the answer keys. `verified.csv` records how the test key was checked against the documents:
+  all 32 test text PDFs against their own text layer (`scripts/04_verify_answer_key.py`: 160 values, all
+  agree), 12 test scans by eye (72 values, all agree), plus a human spot-check (`docs/SPOT_CHECK.md`).
 - Rules were tuned on the **dev** invoices only and frozen (git tag `rules-frozen`) before the single
   run on the **test** invoices. Two vendors' layouts appear only in the test set.
 - The pipeline processes all invoices in one batch, as an AP team would: the duplicate and high-amount
   checks compare each invoice with every other invoice received, so test invoices can use dev invoices
   as vendor history. Only the scoring is split (`--split dev` / `--split test`).
-- `reports/Evaluation_Report.pdf`: field accuracy (text PDFs vs scans), precision and recall per anomaly
-  type, and common failure cases. Details in `reports/test/`.
+- **Official results:** `reports/test/` and `reports/dev/`, scored from the frozen run's outputs, which are
+  kept in `reports/test/frozen_outputs/`. `git checkout rules-frozen` gives the exact code behind them.
+- **After the test run**, two general fixes were made: look a little further below a label, and keep sidebar
+  text that sits next to a table. Their results are in `reports/test_after_fix/` and `reports/dev_after_fix/`
+  and are reported separately, because they were made after seeing the test set. `outputs/` holds the final
+  code's run on all invoices.
+- `reports/Evaluation_Report.pdf` (source: `reports/report.md`): field accuracy (text PDFs vs scans),
+  precision and recall per anomaly type, false alarms and misses by type, and failure examples.
+
+## Known limitations
+
+- The invoices are synthetic and tidier than real mail.
+- Layout rules depend on label synonyms, so new layouts can need new synonyms (see the seen vs unseen gap).
+- Scans: white text on a dark panel and widely spaced monospaced labels are often lost, and line items
+  aren't extracted from tables with a shaded header (layout A scans).
+- The rupee-sign repair can't tell an OCR misread from an alteration that is exactly an added leading 2, 3
+  or 7. That's why every repair is logged and sent to the review queue.
+- Invoice-number keys ignore punctuation ("INV-1-23" matches "INV-12-3"), and a scanned PDF that already
+  has an OCR text layer is treated as a text PDF.
 
 ## Project layout
 ```
 run_pipeline.py          one command for the whole pipeline
 invoice_pipeline/        the engine (reader, ocr, layout, fields, line_items, normalize, checks, export, config)
-scripts/                 00 setup check · 01 generate data · 02 evaluate · 03 build the report
+scripts/                 00 setup check · 01 generate data · 02 evaluate · 03 build the report · 04 verify the answer key · 05 failure crops
 data/                    vendors.csv · invoices/{dev,test} · truth/
 samples/                 small demo set + expected.csv
 outputs/                 the CSV exports
 reports/                 evaluation tables, failure cases, figures, Evaluation_Report.pdf
 tests/                   pytest checks
-docs/                    dataset spec, learning notes, questionnaire, viva Q&A
+docs/                    dataset spec, learning notes, questionnaire, viva Q&A, spot-check list
 ```

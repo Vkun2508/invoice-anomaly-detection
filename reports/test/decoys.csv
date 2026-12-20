@@ -1,0 +1,3 @@
+file,looks_like,note,result
+test/inv_0024.pdf,duplicate,decoy: same invoice number at two different vendors (V02 and V06),correctly not flagged
+test/inv_0068.jpg,high_amount,"decoy: V06 invoice billed in INR; large number but different currency, no INR history",correctly not flagged

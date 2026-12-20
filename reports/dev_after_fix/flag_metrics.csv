@@ -1,0 +1,7 @@
+anomaly_type,true_positives,false_positives,missed,precision,recall,f1
+duplicate,8,0,0,1.000,1.000,1.000
+arithmetic,6,0,0,1.000,1.000,1.000
+high_amount,3,0,0,1.000,1.000,1.000
+missing_field,6,0,0,1.000,1.000,1.000
+unreadable_field,2,0,0,1.000,1.000,1.000
+missing or unreadable (combined),8,0,0,1.000,1.000,1.000

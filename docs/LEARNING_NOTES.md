@@ -173,4 +173,27 @@ typical is this?", in a way that a few outliers can't distort.
 
 ## Results
 
-(Filled in after the test run; see `reports/test/summary.md`.)
+Full numbers: `reports/test/summary.md` and `reports/Evaluation_Report.pdf`.
+
+| Held-out test set, frozen rules | Text PDFs | Scans |
+|---|---|---|
+| Fields right, layouts seen in tuning | 100% | 98% |
+| Fields right, 2 layouts never seen | 71% | 61% |
+| Fields right, all | 84% | 82% |
+
+- **Planted problems:** 7 of 11 duplicates, arithmetic errors and high amounts caught, with 1 false alarm.
+  All 6 missing or unreadable fields were caught. Both decoys were correctly not flagged.
+- **What went wrong:** only the two unseen layouts, plus one ₹ misread:
+  - a totals band whose values sit further below the labels than the rules looked
+  - details in a sidebar beside the table
+  - white text on a black sidebar (scans)
+  - a spaced-out monospaced font (scans)
+
+  The pipeline reported those fields as missing or unreadable instead of guessing, so they went to a
+  person: many false alarms, but no silent errors.
+- **After two general fixes made after the test run** (reported separately): 94% of fields right on test,
+  text PDFs 100%.
+
+**The lesson:** a held-out set with unseen layouts is what shows how a rule-based system really
+generalises. Dev said 100%; the honest answer is "100% on layouts it knows, about 66% on new ones until
+their labels are added".

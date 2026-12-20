@@ -1,0 +1,3 @@
+file,looks_like,note,result
+dev/inv_0021.png,high_amount,decoy: V09 invoice about 5x its other invoices; too little history to judge,correctly not flagged
+dev/inv_0055.pdf,duplicate,decoy: same invoice number at two different vendors (V02 and V06),correctly not flagged
