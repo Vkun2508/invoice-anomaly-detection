@@ -119,7 +119,8 @@ All thresholds and label words live in `invoice_pipeline/config.py`.
   missing and smudged fields, plus decoys that must **not** be flagged.
 - `data/truth/`: the answer keys. `verified.csv` records how the test key was checked against the documents:
   all 32 test text PDFs against their own text layer (`scripts/04_verify_answer_key.py`: 160 values, all
-  agree), 12 test scans by eye (72 values, all agree), plus a human spot-check (`docs/SPOT_CHECK.md`).
+  agree), 12 test scans by eye (72 values, all agree) and 10 more scans checked by hand by the author
+  (60 values, all agree; `docs/SPOT_CHECK.md`).
 - Rules were tuned on the **dev** invoices only and frozen (git tag `rules-frozen`) before the single
   run on the **test** invoices. Two vendors' layouts appear only in the test set.
 - The pipeline processes all invoices in one batch, as an AP team would: the duplicate and high-amount

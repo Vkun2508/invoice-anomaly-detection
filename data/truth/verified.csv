@@ -231,3 +231,63 @@ test/inv_0133.pdf,scanned_pdf,currency,GBP,same,yes,visual,Claude (AI assistant)
 test/inv_0133.pdf,scanned_pdf,subtotal,1924.93,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
 test/inv_0133.pdf,scanned_pdf,tax,384.99,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
 test/inv_0133.pdf,scanned_pdf,total,2309.92,same,yes,visual,Claude (AI assistant): page image compared with the key by eye,2026-12-20
+test/inv_0025.jpg,image,invoice_number,SE/2026/0041,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0025.jpg,image,invoice_date,2026-08-08 (printed '08/08/2026'),same,yes,visual,Vinochan R,2026-12-20
+test/inv_0025.jpg,image,currency,INR,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0025.jpg,image,subtotal,34633.50,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0025.jpg,image,tax,6234.03,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0025.jpg,image,total,40867.53,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0033.jpg,image,invoice_number,,"under a stain: unreadable, as planted",yes,visual,Vinochan R,2026-12-20
+test/inv_0033.jpg,image,invoice_date,2026-05-30 (printed '30/05/2026'),same,yes,visual,Vinochan R,2026-12-20
+test/inv_0033.jpg,image,currency,GBP,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0033.jpg,image,subtotal,1284.54,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0033.jpg,image,tax,258.91,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0033.jpg,image,total,1553.45,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0074.pdf,scanned_pdf,invoice_number,SE/2026/0022,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0074.pdf,scanned_pdf,invoice_date,2026-02-26 (printed '26/02/2026'),same,yes,visual,Vinochan R,2026-12-20
+test/inv_0074.pdf,scanned_pdf,currency,INR,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0074.pdf,scanned_pdf,subtotal,49344.62,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0074.pdf,scanned_pdf,tax,8437.93,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0074.pdf,scanned_pdf,total,55315.32,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0076.jpg,image,invoice_number,CFL/26-27/0054,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0076.jpg,image,invoice_date,2026-05-02 (printed '2026-05-02'),same,yes,visual,Vinochan R,2026-12-20
+test/inv_0076.jpg,image,currency,INR,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0076.jpg,image,subtotal,59119.44,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0076.jpg,image,tax,11411.90,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0076.jpg,image,total,74811.34,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0081.pdf,scanned_pdf,invoice_number,WPC0038,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0081.pdf,scanned_pdf,invoice_date,2026-03-07 (printed '07/03/2026'),same,yes,visual,Vinochan R,2026-12-20
+test/inv_0081.pdf,scanned_pdf,currency,GBP,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0081.pdf,scanned_pdf,subtotal,1806.17,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0081.pdf,scanned_pdf,tax,366.03,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0081.pdf,scanned_pdf,total,,"under a stain: unreadable, as planted",yes,visual,Vinochan R,2026-12-20
+test/inv_0096.pdf,scanned_pdf,invoice_number,SE-2026-41,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0096.pdf,scanned_pdf,invoice_date,2026-08-08 (printed '08/08/2026'),same,yes,visual,Vinochan R,2026-12-20
+test/inv_0096.pdf,scanned_pdf,currency,INR,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0096.pdf,scanned_pdf,subtotal,34633.50,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0096.pdf,scanned_pdf,tax,6234.03,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0096.pdf,scanned_pdf,total,40867.53,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0103.jpg,image,invoice_number,SE/2026/0047,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0103.jpg,image,invoice_date,2026-09-24 (printed '24/09/2026'),same,yes,visual,Vinochan R,2026-12-20
+test/inv_0103.jpg,image,currency,INR,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0103.jpg,image,subtotal,28463.98,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0103.jpg,image,tax,5123.52,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0103.jpg,image,total,33587.50,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0111.jpg,image,invoice_number,3173,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0111.jpg,image,invoice_date,"2026-10-30 (printed 'Oct 30, 2026')",same,yes,visual,Vinochan R,2026-12-20
+test/inv_0111.jpg,image,currency,USD,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0111.jpg,image,subtotal,2606.51,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0111.jpg,image,tax,187.08,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0111.jpg,image,total,2859.59,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0132.pdf,scanned_pdf,invoice_number,SE/2026/0022,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0132.pdf,scanned_pdf,invoice_date,2026-02-26 (printed '26/02/2026'),same,yes,visual,Vinochan R,2026-12-20
+test/inv_0132.pdf,scanned_pdf,currency,INR,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0132.pdf,scanned_pdf,subtotal,49344.62,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0132.pdf,scanned_pdf,tax,8437.93,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0132.pdf,scanned_pdf,total,55315.32,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0134.pdf,scanned_pdf,invoice_number,GL-00064,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0134.pdf,scanned_pdf,invoice_date,2026-06-05 (printed '05 Jun 2026'),same,yes,visual,Vinochan R,2026-12-20
+test/inv_0134.pdf,scanned_pdf,currency,INR,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0134.pdf,scanned_pdf,subtotal,14728.16,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0134.pdf,scanned_pdf,tax,2579.36,same,yes,visual,Vinochan R,2026-12-20
+test/inv_0134.pdf,scanned_pdf,total,16909.11,same,yes,visual,Vinochan R,2026-12-20

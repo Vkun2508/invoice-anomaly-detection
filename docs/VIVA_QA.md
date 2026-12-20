@@ -221,8 +221,9 @@ through unflagged. For AP, a false alarm costs a minute of checking; a silently 
 
 **39. How do you know your answer key is right?**
 All 160 key values on the 32 test text PDFs were checked against the PDFs' own text layer by a script, and
-all agree. 12 scans (72 values) were compared by eye, and all agree. 10 more scans are on a spot-check list
-(`docs/SPOT_CHECK.md`).
+all agree. 12 scans (72 values) were compared by eye, and all agree. I then checked 10 more scans by hand
+myself (60 values, `docs/SPOT_CHECK.md`), and all agree too. So 54 of the 61 test invoices were checked
+against the documents themselves.
 
 **40. What did the code review before the freeze find?**
 Two blockers. First, the ₹ repair could turn a round amount like ₹300.00 into ₹0.00 and hide a real error.

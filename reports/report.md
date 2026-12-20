@@ -64,9 +64,9 @@ wrong. The test key was therefore checked against the documents themselves:
   confirmed as CGST + SGST halves.
 - **12 test scans, covering all six layouts:** compared with the key by eye, 72 values, all agreeing. This
   check was done by the AI coding assistant used on the project.
-- **10 more scans:** listed for a human spot-check in `docs/SPOT_CHECK.md`.
+- **10 more scans:** checked by hand by the project author, 60 values, all agreeing (`docs/SPOT_CHECK.md`).
 
-Every check is recorded in `data/truth/verified.csv`.
+In all, 54 of the 61 test invoices were checked against the documents. Every check is recorded in `data/truth/verified.csv`.
 
 ## 2. Method
 
