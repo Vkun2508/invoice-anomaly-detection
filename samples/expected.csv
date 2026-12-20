@@ -1,0 +1,16 @@
+file,expected_flags,note
+inv_0009.jpg,none,normal V06 invoice (builds the V06 amount history)
+inv_0010.pdf,none,clean scanned PDF (needs OCR)
+inv_0011.pdf,arithmetic,printed numbers do not add up
+inv_0030.jpg,none,clean image scan (needs OCR)
+inv_0047.pdf,none,normal V06 invoice (builds the V06 amount history)
+inv_0048.pdf,none,normal V06 invoice (builds the V06 amount history)
+inv_0055.pdf,none,V02 invoice number equals a V06 sample number (3155) but different vendor: must NOT be flagged
+inv_0058.pdf,none,"original of an exact-copy pair: both files carry the same date, so the earlier file name is treated as the original"
+inv_0064.pdf,none,normal V06 invoice (builds the V06 amount history)
+inv_0073.pdf,none,normal V06 invoice (builds the V06 amount history)
+inv_0084.pdf,none,normal V06 invoice (builds the V06 amount history)
+inv_0087.jpg,missing_field,a key field is not printed on the invoice
+inv_0091.pdf,duplicate,exact re-send of inv_0058.pdf under a new name
+inv_0117.jpg,unreadable_field,coffee stain hides a value in the scan
+inv_0122.pdf,high_amount,V06 total far above the vendor's usual size

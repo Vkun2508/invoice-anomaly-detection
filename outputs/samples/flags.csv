@@ -1,0 +1,7 @@
+﻿source_file,flag_type,fields,priority,reason,related_file
+inv_0011.pdf,arithmetic,subtotal,high,"The 3 line amounts add up to $6,437.04, but the subtotal says $6,599.67 ($162.63 more).",
+inv_0087.jpg,missing_field,invoice_date,medium,No invoice date found on the invoice.,
+inv_0087.jpg,ocr_repair,total,low,"OCR seems to have read the rupee sign as a digit: total read as ₹7,64,046.28, corrected to ₹64,046.28. The corrected values make the invoice add up; please confirm against the original.",
+inv_0091.pdf,duplicate,vendor|invoice_number,high,"Same vendor (Greenleaf Office Supplies) and invoice number GL-00078 as inv_0058.pdf. Totals match (₹18,456.57), so this looks like a re-submission.",inv_0058.pdf
+inv_0117.jpg,unreadable_field,total,high,The total can't be read: no readable total line on this scan (there is a subtotal or tax line). Please check the original.,
+inv_0122.pdf,high_amount,total,high,"Total $15,381.11 is 6.6x this vendor's typical USD invoice (median $2,317.81 over 6 other invoices; the highest of those is $3,051.78).",

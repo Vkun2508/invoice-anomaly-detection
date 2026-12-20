@@ -1,0 +1,13 @@
+# The libraries this project needs, pinned so results can be reproduced.
+# Install with:  python -m pip install -r requirements.txt
+# The three the brief names:
+pandas==3.1.1        # tables: the CSV exports and the evaluation
+PyMuPDF==2.2         # reads PDF text with word positions; also renders pages to images and builds our test PDFs
+pytesseract==0.3.13  # Python bridge to the Tesseract OCR program (Tesseract itself is installed separately)
+# Helpers:
+Pillow==13.0.0       # image handling: cleaning up scans before OCR, making the synthetic "scans"
+numpy==2.5.5         # fast number arrays (scan noise, statistics)
+matplotlib==3.11.2   # the accuracy chart in the report
+markdown==3.11.4     # turns the report from Markdown into HTML before printing it to PDF
+pytest==9.2.0        # automatic checks (tests)
+pymupdf-fonts==1.0.5  # Noto Sans / Ubuntu / Fira fonts (with the rupee sign) for the synthetic invoices

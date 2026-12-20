@@ -1,0 +1,11 @@
+# Python's own temporary files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments (ours lives outside OneDrive, but just in case)
+venv/
+.venv/
+
+# OCR cache: rebuilt automatically on the first run
+data/cache/

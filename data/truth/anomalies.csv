@@ -1,0 +1,47 @@
+file,anomaly_type,fields,related_file,is_decoy,note
+dev/inv_0011.pdf,arithmetic,subtotal,,0,subtotal_mismatch: printed subtotal differs from the sum of the line amounts by 162.63
+dev/inv_0021.png,high_amount,total,,1,decoy: V09 invoice about 5x its other invoices; too little history to judge
+dev/inv_0022.pdf,duplicate,invoice_number|total,dev/inv_0127.pdf,0,same invoice in a different format (text_pdf -> scanned_pdf)
+dev/inv_0023.pdf,arithmetic,line_items,,0,line_amount_mismatch: line 6 amount differs from qty x unit_price by -482.06
+dev/inv_0032.pdf,duplicate,invoice_number|total,dev/inv_0090.pdf,0,same invoice in a different format (text_pdf -> scanned_pdf)
+dev/inv_0051.pdf,missing_field,tax,,0,tax not printed on the invoice
+dev/inv_0055.pdf,duplicate,invoice_number,dev/inv_0084.pdf,1,decoy: same invoice number at two different vendors (V02 and V06)
+dev/inv_0056.pdf,duplicate,total,dev/inv_0006.pdf,0,"revised copy: same vendor and number, different but internally consistent amounts"
+dev/inv_0058.pdf,duplicate,invoice_number|total,dev/inv_0091.pdf,0,exact re-send: byte copy of the original under a new name
+dev/inv_0059.jpg,high_amount,total,,0,total about 5.4x the vendor's typical invoice
+dev/inv_0061.pdf,duplicate,invoice_number|total,dev/inv_0086.pdf,0,exact re-send: byte copy of the original under a new name
+dev/inv_0070.pdf,arithmetic,total,,0,total_mismatch: printed total differs from subtotal-discount+fees+tax(+round off) by -513.68
+dev/inv_0071.pdf,arithmetic,total,,0,total_mismatch: printed total differs from subtotal-discount+fees+tax(+round off) by 488.47
+dev/inv_0077.jpg,arithmetic,subtotal,,0,subtotal_mismatch: printed subtotal differs from the sum of the line amounts by 302.41
+dev/inv_0087.jpg,missing_field,invoice_date,,0,invoice_date not printed on the invoice
+dev/inv_0088.pdf,duplicate,invoice_number,dev/inv_0078.pdf,0,re-issued with the invoice number written differently (GL-00051 -> GL-51)
+dev/inv_0099.pdf,arithmetic,line_items,,0,line_amount_mismatch: line 2 amount differs from qty x unit_price by -1823.67
+dev/inv_0105.pdf,duplicate,invoice_number|total,dev/inv_0063.pdf,0,exact re-send: byte copy of the original under a new name
+dev/inv_0110.pdf,missing_field,invoice_number,,0,invoice_number not printed on the invoice
+dev/inv_0117.jpg,unreadable_field,total,,0,coffee stain over the total value
+dev/inv_0118.pdf,high_amount,total,,0,total about 7.0x the vendor's typical invoice
+dev/inv_0120.pdf,missing_field,currency,,0,currency not printed on the invoice
+dev/inv_0122.pdf,high_amount,total,,0,total about 6.4x the vendor's typical invoice
+dev/inv_0125.pdf,missing_field,invoice_number,,0,invoice_number not printed on the invoice
+dev/inv_0126.jpg,missing_field,invoice_date,,0,invoice_date not printed on the invoice
+dev/inv_0128.pdf,duplicate,invoice_number|total,dev/inv_0049.pdf,0,same invoice in a different format (scanned_pdf -> text_pdf)
+dev/inv_0129.jpg,unreadable_field,invoice_date,,0,coffee stain over the invoice_date value
+test/inv_0005.pdf,missing_field,tax,,0,tax not printed on the invoice
+test/inv_0008.pdf,missing_field,invoice_number,,0,invoice_number not printed on the invoice
+test/inv_0024.pdf,duplicate,invoice_number,test/inv_0014.pdf,1,decoy: same invoice number at two different vendors (V02 and V06)
+test/inv_0026.jpg,arithmetic,total,,0,total_mismatch: printed total differs from subtotal-discount+fees+tax(+round off) by -8300.78
+test/inv_0027.pdf,high_amount,total,,0,total about 7.6x the vendor's typical invoice
+test/inv_0033.jpg,unreadable_field,invoice_number,,0,coffee stain over the invoice_number value
+test/inv_0038.pdf,high_amount,total,,0,total about 8.9x the vendor's typical invoice
+test/inv_0043.pdf,missing_field,currency,,0,currency not printed on the invoice
+test/inv_0052.pdf,duplicate,invoice_number|total,test/inv_0134.pdf,0,exact re-send: byte copy of the original under a new name
+test/inv_0065.pdf,high_amount,total,,0,total about 6.5x the vendor's typical invoice
+test/inv_0068.jpg,high_amount,total,,1,"decoy: V06 invoice billed in INR; large number but different currency, no INR history"
+test/inv_0079.pdf,arithmetic,subtotal,,0,subtotal_mismatch: printed subtotal differs from the sum of the line amounts by 138.29
+test/inv_0081.pdf,unreadable_field,total,,0,coffee stain over the total value
+test/inv_0082.pdf,arithmetic,line_items,,0,line_amount_mismatch: line 1 amount differs from qty x unit_price by 53.41
+test/inv_0096.pdf,duplicate,invoice_number,test/inv_0025.jpg,0,re-issued with the invoice number written differently (SE/2026/0041 -> SE-2026-41)
+test/inv_0101.pdf,duplicate,invoice_number|total,test/inv_0028.pdf,0,same invoice in a different format (text_pdf -> scanned_pdf)
+test/inv_0107.pdf,arithmetic,total,,0,total_mismatch: printed total differs from subtotal-discount+fees+tax(+round off) by -85.98
+test/inv_0124.pdf,missing_field,invoice_date,,0,invoice_date not printed on the invoice
+test/inv_0132.pdf,duplicate,invoice_number|total,test/inv_0074.pdf,0,exact re-send: byte copy of the original under a new name

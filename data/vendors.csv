@@ -1,0 +1,10 @@
+vendor_id,name,aliases,default_currency,date_order
+V01,Sharma Electricals Pvt Ltd,Sharma Electricals,INR,DMY
+V02,Deccan Packaging Industries,Deccan Packaging,INR,DMY
+V03,Greenleaf Office Supplies,Greenleaf Office Supplies Pvt Ltd|Greenleaf Office,INR,DMY
+V04,Coastal Freight & Logistics,Coastal Freight and Logistics|Coastal Freight,INR,YMD
+V05,Quillstone Software LLC,Quillstone Software,USD,MDY
+V06,Harbor Point Hardware Inc,Harbor Point Hardware,USD,MDY
+V07,Elbtal Maschinenteile GmbH,Elbtal Maschinenteile,EUR,DMY
+V08,Wexcombe Print Co Ltd,Wexcombe Print Co|Wexcombe Print,GBP,DMY
+V09,Lotus Catering Services,Lotus Catering,INR,DMY
